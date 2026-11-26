@@ -2619,6 +2619,42 @@
    "scene_names": [],
    "verified": false,
    "notes": "young clean female skin base"
+  },
+  {
+   "id": "eye/ha_male_african",
+   "type": "eye",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Actor/Eye/Human Anatomy/Male African.ccEye",
+   "license": "cc4-bundled",
+   "exportable": true,
+   "verified": false,
+   "notes": "Jayden (CXRP-916): brown iris matching the Male African skin. Loaded with CC4's Replace (load_item answers the Replace / Material Only dialog in silent mode, 2026-11-27)."
+  },
+  {
+   "id": "eye/ha_female_asian",
+   "type": "eye",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Actor/Eye/Human Anatomy/Female Asian.ccEye",
+   "license": "cc4-bundled",
+   "exportable": true,
+   "verified": false,
+   "notes": "Maya (CXRP-917): dark brown iris matching the Female Asian skin. Loaded with CC4's Replace (load_item answers the Replace / Material Only dialog in silent mode, 2026-11-27)."
+  },
+  {
+   "id": "eye/ha_male_athletic",
+   "type": "eye",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Actor/Eye/Human Anatomy/Male Althletic.ccEye",
+   "license": "cc4-bundled",
+   "exportable": true,
+   "verified": false,
+   "notes": "Human Anatomy Male Athletic eyes (file name misspelt by Reallusion). Loaded with CC4's Replace (load_item answers the Replace / Material Only dialog in silent mode, 2026-11-27)."
+  },
+  {
+   "id": "eye/ha_male_old_a",
+   "type": "eye",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Actor/Eye/Human Anatomy/Male Old A.ccEye",
+   "license": "cc4-bundled",
+   "exportable": true,
+   "verified": false,
+   "notes": "Human Anatomy Male Old A eyes. Loaded with CC4's Replace (load_item answers the Replace / Material Only dialog in silent mode, 2026-11-27)."
   }
  ]
 }

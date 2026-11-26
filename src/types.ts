@@ -183,6 +183,12 @@ export interface ShaderParameters extends OperationResult {
   parameters?: Record<string, number[]>;
 }
 
+export interface SetTextureWeightResult extends OperationResult {
+  mesh?: string;
+  material?: string;
+  channel?: TextureChannel;
+}
+
 export interface SetOpacityResult extends OperationResult {
   mesh?: string;
   material?: string;

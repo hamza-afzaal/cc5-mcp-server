@@ -101,6 +101,23 @@ export function registerMaterialTools(server: McpServer, bridge: CC4Bridge) {
   );
 
   server.tool(
+    "set_texture_weight",
+    "Set the strength of one texture channel of a material, 0..1 (CC4's texture weight; 1 = full). E.g. CC_Base_Body/Std_Skin_Head normal at 0.2 softens the deep brow creases an adult skin scan gives a teen. One undo step. Check with capture_views (the first render after a material change can be stale).",
+    {
+      mesh_name: z.string().max(256).describe("Mesh name (from get_material_info), e.g. CC_Base_Body"),
+      material_name: z.string().max(256).describe("Material name (from get_material_info), e.g. Std_Skin_Head"),
+      channel: z.enum(["diffuse", "normal", "roughness", "ao"]).describe("Material channel"),
+      weight: z.number().min(0).max(1).describe("0..1"),
+    },
+    async ({ mesh_name, material_name, channel, weight }) => bridgeCall(
+      () => bridge.setTextureWeight(mesh_name, material_name, channel, weight),
+      (result) => result.success
+        ? `${result.mesh ?? mesh_name}/${result.material ?? material_name} ${channel} weight set to ${weight}.`
+        : `Failed: ${result.error}`,
+    )
+  );
+
+  server.tool(
     "get_shader_parameters",
     "Get the Digital Human Shader parameters for a material (skin roughness scales, SSS radius/falloff/IOR, micronormal strength, specular, etc.). Each value is a list of floats. Use get_material_info first for valid mesh/material names, then set_shader_parameter to change one.",
     {

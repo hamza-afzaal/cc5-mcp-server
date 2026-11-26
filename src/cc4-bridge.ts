@@ -28,6 +28,7 @@ import type {
   TextureColorAdjust,
   ShaderParameters,
   SetOpacityResult,
+  SetTextureWeightResult,
   SetShaderParameterResult,
   DiagnosticQuery,
   OperationResult,
@@ -476,6 +477,12 @@ export class CC4Bridge {
       mesh_name: meshName,
       material_name: materialName,
     });
+  }
+
+  /** Strength of one texture channel, 0..1 (e.g. the head normal map at 0.2 to soften an adult scan's creases on a teen). */
+  async setTextureWeight(meshName: string, materialName: string, channel: TextureChannel, weight: number): Promise<SetTextureWeightResult> {
+    return this.request<SetTextureWeightResult>("/material/texture/weight", "POST",
+      { mesh_name: meshName, material_name: materialName, channel, weight });
   }
 
   /** Material opacity 0..1 (e.g. 0 hides canvas shoes kept on under modelled shoes for their heel lift). */

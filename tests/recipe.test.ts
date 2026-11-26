@@ -199,6 +199,28 @@ describe("applyRecipe", () => {
     expect(b.setOpacity).toHaveBeenCalledWith("Canvas_shoes", "Canvas_shoes", 0);
   });
 
+  it("loads the eye preset before the skin presets and sets texture weights after the SkinGen exit", async () => {
+    const b = happyBridge();
+    b.setOpacity.mockResolvedValue({ success: true, opacity: 0 });
+    b.setTextureWeight.mockResolvedValue({ success: true });
+    const tw = { mesh: "CC_Base_Body", material: "Std_Skin_Head", channel: "normal", weight: 0.2 };
+    const report = await applyRecipe(b as never, fixtureAllowlist(), recipe({
+      ...LOOK,
+      eyes: "allowlist:eye/ha_male_african",
+      opacity: [{ mesh: "Canvas_shoes", material: "Canvas_shoes", opacity: 0 }],
+      texture_weights: [tw],
+    }));
+    expect(report.ok).toBe(true);
+    expect(report.warnings.join(" ")).not.toMatch(/eye\/ha_male_african loaded but added no new scene item/);
+    const steps = report.steps.map((s) => s.step);
+    expect(steps.indexOf("load_eyes")).toBeLessThan(steps.indexOf("load_skin"));
+    expect(steps.slice(-3)).toEqual(["opacity", "leave_skingen", "texture_weight"]);
+    expect(b.loadItem).toHaveBeenCalledWith("D:/T/Actor/Eye/Human Anatomy/Male African.ccEye");
+    expect(b.setTextureWeight).toHaveBeenCalledWith("CC_Base_Body", "Std_Skin_Head", "normal", 0.2);
+    expect(() => recipe({ texture_weights: [{ ...tw, weight: 1.5 }] })).toThrow();
+    expect(() => resolveRecipe(recipe({ eyes: "allowlist:hair/short_grey" }), fixtureAllowlist())).toThrow(/eyes: .*expected eye/);
+  });
+
   it("stops when a garment FBX adds nothing, and rejects garment paths outside the character folder", async () => {
     const b = happyBridge();
     b.loadGarmentFbx.mockResolvedValue({ success: false, error: "not skinned" });

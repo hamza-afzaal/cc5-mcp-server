@@ -55,6 +55,14 @@ export const OpacitySchema = z.object({
   opacity: z.number().min(0).max(1),
 }).strict();
 export type Opacity = z.infer<typeof OpacitySchema>;
+/** One texture channel's strength, 0..1 (e.g. the head normal map at 0.2: an adult skin scan's creases on a teen). */
+export const TextureWeightSchema = z.object({
+  mesh: z.string().min(1),
+  material: z.string().min(1),
+  channel: z.enum(["diffuse", "normal", "roughness", "ao"]),
+  weight: z.number().min(0).max(1),
+}).strict();
+export type TextureWeight = z.infer<typeof TextureWeightSchema>;
 /** A garment-intake FBX, relative to the character folder (<workspace>/<id>/), e.g. "garments/v21/carter_slacks.fbx". */
 const GarmentPath = z.string().regex(/^(?![\\/])(?!.*\.\.)[^:]+\.fbx$/i, "an .fbx path relative to the character folder");
 const ADJUST_KEYS = ["hue", "saturation", "brightness", "contrast", "cyan", "magenta", "yellow"] as const;
@@ -87,6 +95,8 @@ export const RecipeSchema = z.object({
     tint: z.record(z.number()).optional(),
   }).strict().optional(),
   hair: Ref.nullable().optional(),
+  /** An eye preset (.ccEye, iris and sclera), e.g. the Human Anatomy eyes matching the skin; loaded with CC4's Replace. */
+  eyes: Ref.optional(),
   clothes: z.array(Ref).default([]),
   accessories: z.array(Ref).default([]),
   /** Scene items the base avatar brings that this character doesn't wear (e.g. Camila's underwear). */
@@ -100,6 +110,7 @@ export const RecipeSchema = z.object({
   /** Shader values set after the texture colours (strand hair takes its colour from RootColor/TipColor, not the texture). */
   shader_params: z.array(ShaderParamSchema).default([]),
   opacity: z.array(OpacitySchema).default([]),
+  texture_weights: z.array(TextureWeightSchema).default([]),
   lod_profile: z.string().optional(),
   motions: z.array(Ref).default([]),
   salsa: z.record(z.unknown()).optional(),
@@ -125,6 +136,7 @@ interface ResolvedRecipe {
   skin?: AllowlistItem;
   skinLayers: AllowlistItem[];
   hair?: AllowlistItem;
+  eyes?: AllowlistItem;
   clothes: AllowlistItem[];
   accessories: AllowlistItem[];
   motions: AllowlistItem[];
@@ -145,6 +157,7 @@ export function resolveRecipe(recipe: Recipe, allowlist: AllowlistIndex): Resolv
   const skin = recipe.skin?.preset ? one(recipe.skin.preset, ["skin"], "skin.preset") : undefined;
   const skinLayers = (recipe.skin?.layers ?? []).map((r, i) => one(r, ["skin", "makeup"], `skin.layers[${i}]`));
   const hair = recipe.hair ? one(recipe.hair, ["hair"], "hair") : undefined;
+  const eyes = recipe.eyes ? one(recipe.eyes, ["eye"], "eyes") : undefined;
   const clothes = recipe.clothes.map((r, i) => one(r, ["clothes", "shoes"], `clothes[${i}]`));
   const accessories = recipe.accessories.map((r, i) => one(r, ["accessory"], `accessories[${i}]`));
   const motions = recipe.motions.map((r, i) => one(r, ["motion"], `motions[${i}]`));
@@ -152,7 +165,7 @@ export function resolveRecipe(recipe: Recipe, allowlist: AllowlistIndex): Resolv
     throw new Error(`Recipe '${recipe.id}' has ${problems.length} unresolved reference(s):\n- ${problems.join("\n- ")}`);
   }
   return {
-    base, skin, hair,
+    base, skin, hair, eyes,
     skinLayers: skinLayers as AllowlistItem[],
     clothes: clothes as AllowlistItem[],
     accessories: accessories as AllowlistItem[],
@@ -186,7 +199,7 @@ export async function applyRecipe(
   const resolved = resolveRecipe(recipe, allowlist);
   const steps: RecipeStep[] = [];
   const warnings: string[] = [];
-  const unverified = [resolved.base, resolved.skin, ...resolved.skinLayers, resolved.hair, ...resolved.clothes, ...resolved.accessories]
+  const unverified = [resolved.base, resolved.skin, ...resolved.skinLayers, resolved.hair, resolved.eyes, ...resolved.clothes, ...resolved.accessories]
     .filter((i): i is AllowlistItem => !!i && !i.verified)
     .map((i) => i.id);
   if (unverified.length) warnings.push(`License not yet verified for: ${unverified.join(", ")}`);
@@ -258,7 +271,7 @@ export async function applyRecipe(
     const res = await bridge.loadItem(item.path);
     if (!res.success) return fail(`load_${kind}`, { item: item.id, error: res.error });
     const added = res.added ? [...res.added.clothes, ...res.added.hair, ...res.added.accessories] : [];
-    if (!kind.startsWith("skin") && added.length === 0) warnings.push(`${item.id} loaded but added no new scene item`);
+    if (!kind.startsWith("skin") && kind !== "eyes" && added.length === 0) warnings.push(`${item.id} loaded but added no new scene item`);
     steps.push({ step: `load_${kind}`, ok: true, detail: { item: item.id, added } });
     return null;
   };
@@ -296,6 +309,12 @@ export async function applyRecipe(
     const added = res.added ? [...res.added.clothes, ...res.added.hair, ...res.added.accessories] : [];
     if (!added.length) return fail("load_garment", { path: rel, error: res.error ?? "nothing added" });
     steps.push({ step: "load_garment", ok: true, detail: { path: rel, added } });
+  }
+
+  // 4b2. Eye preset (iris/sclera), before the SkinGen loads.
+  if (resolved.eyes) {
+    const failed = await load("eyes", resolved.eyes);
+    if (failed) return failed;
   }
 
   // 4c. Skin base and SkinGen layers last of the loads: they put CC4 into SkinGen mode,
@@ -353,6 +372,15 @@ export async function applyRecipe(
     const opened = await bridge.openProject(saved.path ?? copy);
     if (!opened.success) return fail("leave_skingen", { open: opened.error });
     steps.push({ step: "leave_skingen", ok: true, detail: saved.path });
+  }
+
+  // 7b. Texture channel strengths (e.g. a softer head normal map), after the SkinGen exit: a weight set while
+  // CC4 is still in SkinGen mode is gone after the save and reopen (Jayden, 2026-11-27).
+  for (const tw of recipe.texture_weights) {
+    current = `texture_weight (${tw.mesh}|${tw.material}|${tw.channel})`;
+    const res = await bridge.setTextureWeight(tw.mesh, tw.material, tw.channel, tw.weight);
+    if (!res.success) return fail("texture_weight", { ...tw, error: res.error });
+    steps.push({ step: "texture_weight", ok: true, detail: tw });
   }
 
   // 8. Fields recorded but not applied at authoring time.
@@ -471,6 +499,8 @@ export async function exportRecipe(bridge: CC4Bridge, allowlist: AllowlistIndex)
     texture_colors: textureColors,
     ...(prior?.shader_params.length ? { shader_params: prior.shader_params } : {}),
     ...(prior?.opacity.length ? { opacity: prior.opacity } : {}),
+    ...(prior?.texture_weights.length ? { texture_weights: prior.texture_weights } : {}),
+    ...(prior?.eyes ? { eyes: prior.eyes } : {}),
     ...(prior?.lod_profile ? { lod_profile: prior.lod_profile } : {}),
     motions: prior?.motions ?? [],
     ...(prior?.salsa ? { salsa: prior.salsa } : {}),

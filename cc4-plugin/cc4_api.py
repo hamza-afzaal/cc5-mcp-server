@@ -1551,6 +1551,37 @@ def load_texture(mesh_name: str, material_name: str, channel: str, image_path: s
     return {"success": True, "mesh": mesh_name, "material": material_name, "channel": channel, "path": path}
 
 
+def set_texture_weight(mesh_name: str, material_name: str, channel: str, weight: float) -> dict[str, Any]:
+    """Strength of one texture channel, 0..1 (RIMaterialComponent.AddTextureWeightKey at the current time), e.g. the
+    head normal map at 0.4 to soften the deep brow creases of an adult skin scan on a teen (Jayden, CXRP-916).
+    One undo step; read back with GetTextureWeights."""
+    if channel not in _TEXTURE_CHANNELS:
+        return {"success": False, "error": f"channel must be one of {sorted(_TEXTURE_CHANNELS)}"}
+    error = _validate_material_names(mesh_name, material_name)
+    if error:
+        return {"success": False, "error": error}
+    avatar = get_first_avatar()
+    if not avatar:
+        return {"success": False, "error": "No avatar in scene"}
+    mat_comp, error = _get_valid_mesh_material(avatar, mesh_name, material_name)
+    if error:
+        return {"success": False, "error": error}
+    ech = getattr(RLPy, _TEXTURE_CHANNELS[channel])
+    before = [float(v) for v in mat_comp.GetTextureWeights(mesh_name, material_name)]
+    key = RLPy.RKey()
+    key.SetTime(RLPy.RGlobal.GetTime())
+    RLPy.RGlobal.BeginAction("Set Texture Weight")
+    try:
+        # 0..1 (GetTextureWeights reads 1.0 for a full-strength channel; unlike the 0..100 opacity weight)
+        status = mat_comp.AddTextureWeightKey(key, mesh_name, material_name, ech, max(0.0, min(1.0, float(weight))))
+        RLPy.RGlobal.ObjectModified(avatar, _EOMTYPE_MATERIAL)
+    finally:
+        RLPy.RGlobal.EndAction()
+    after = [float(v) for v in mat_comp.GetTextureWeights(mesh_name, material_name)]
+    return {"success": _ok(status), "mesh": mesh_name, "material": material_name, "channel": channel,
+            "channel_index": int(ech), "weights_before": before, "weights_after": after}
+
+
 def set_opacity(mesh_name: str, material_name: str, opacity: float) -> dict[str, Any]:
     """Material opacity 0..1 (RIMaterialComponent.AddOpacityKey at the current time), e.g. 0 to hide the canvas shoes
     that stay on under garment-intake dress shoes for their heel lift (S4 then drops the mesh). One undo step."""
@@ -2279,7 +2310,7 @@ def set_morphs(entries: list) -> dict[str, Any]:
 
 _ITEM_EXTENSIONS = (".ccavatar", ".ccproject", ".cccloth", ".ccshoes", ".ccacc", ".ccaccessory", ".cchair",
                     ".rlhair", ".rlhairstyle", ".ccskin", ".ccavatarpreset", ".iavatar", ".iclothes", ".ihair",
-                    ".iaccessory", ".ishoe", ".iskin", ".ccskingenpreset")
+                    ".iaccessory", ".ishoe", ".iskin", ".ccskingenpreset", ".cceye")
 
 
 def _item_names(avatar) -> dict[str, list[str]]:
@@ -2330,6 +2361,20 @@ def load_item(file_path: str) -> dict[str, Any]:
         # CC4 then stays in SkinGen mode (hair, brows and clothes hidden; RScene.Show doesn't help) until the
         # project is saved and reopened. A second preset of a kind already applied opens an Add/Replace dialog;
         # silent mode is meant to answer it with the default button (Add).
+        g = RLPy.RGlobal
+        silent = hasattr(g, "SetSilentMode")
+        was_silent = bool(g.GetSilentMode()) if silent else False
+        try:
+            if silent:
+                g.SetSilentMode(True)
+            status = RLPy.RFileIO.LoadFile(file_path, True, avatar)
+        finally:
+            if silent:
+                g.SetSilentMode(was_silent)
+    elif file_path.lower().endswith(".cceye") and avatar:
+        # eye presets (iris/sclera textures and eye shader) apply to a character, like a double-click on it. CC4 asks
+        # Replace / Material Only / Cancel (the avatar always has eyes); silent mode takes the default, Replace
+        # (the owner's choice on Jayden, 2026-11-27).
         g = RLPy.RGlobal
         silent = hasattr(g, "SetSilentMode")
         was_silent = bool(g.GetSilentMode()) if silent else False
@@ -3032,6 +3077,7 @@ ACTIONS: dict[str, tuple[Any, list[str], float]] = {
     "get_diffuse_color":     (lambda p: get_diffuse_color(p["mesh_name"], p["material_name"]), ["mesh_name", "material_name"], DEFAULT_TIMEOUT_S),
     "set_texture_color":     (lambda p: set_texture_color(p["mesh_name"], p["material_name"], *[float(p.get(k, 0)) for k in ("hue", "saturation", "brightness", "contrast", "cyan", "magenta", "yellow")]), ["mesh_name", "material_name"], DEFAULT_TIMEOUT_S),
     "set_opacity":           (lambda p: set_opacity(p["mesh_name"], p["material_name"], float(p["opacity"])), ["mesh_name", "material_name", "opacity"], DEFAULT_TIMEOUT_S),
+    "set_texture_weight":    (lambda p: set_texture_weight(p["mesh_name"], p["material_name"], p["channel"], float(p["weight"])), ["mesh_name", "material_name", "channel", "weight"], DEFAULT_TIMEOUT_S),
     "load_texture":          (lambda p: load_texture(p["mesh_name"], p["material_name"], p["channel"], p["image_path"]), ["mesh_name", "material_name", "channel", "image_path"], DEFAULT_TIMEOUT_S),
     "set_diffuse_color":     (lambda p: set_diffuse_color(p["mesh_name"], p["material_name"], float(p["r"]), float(p["g"]), float(p["b"])), ["mesh_name", "material_name", "r", "g", "b"], DEFAULT_TIMEOUT_S),
     "get_shader_parameters": (lambda p: get_shader_parameters(p["mesh_name"], p["material_name"]), ["mesh_name", "material_name"], DEFAULT_TIMEOUT_S),
@@ -3097,6 +3143,7 @@ POST_ROUTES: dict[str, str] = {
     "/material/texture_color/set": "set_texture_color",
     "/material/texture/load": "load_texture",
     "/material/opacity/set": "set_opacity",
+    "/material/texture/weight": "set_texture_weight",
     "/material/shader/get": "get_shader_parameters",
     "/material/shader/set": "set_shader_parameter",
     "/diagnostics":         "diagnostics",

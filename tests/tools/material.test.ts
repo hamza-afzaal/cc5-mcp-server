@@ -27,8 +27,15 @@ beforeEach(() => {
 // ── tool registration ─────────────────────────────────────────────────────────
 
 describe("registerMaterialTools – registration", () => {
-  it("registers exactly 7 tools", () => {
-    expect(server.tool).toHaveBeenCalledTimes(7);
+  it("registers exactly 8 tools", () => {
+    expect(server.tool).toHaveBeenCalledTimes(8);
+  });
+
+  it("set_texture_weight passes the channel and weight", async () => {
+    bridge.setTextureWeight.mockResolvedValue({ success: true, mesh: "CC_Base_Body", material: "Std_Skin_Head", channel: "normal" });
+    const text = (await server.getRegisteredTool("set_texture_weight")({ mesh_name: "CC_Base_Body", material_name: "Std_Skin_Head", channel: "normal", weight: 0.2 })).content[0].text;
+    expect(bridge.setTextureWeight).toHaveBeenCalledWith("CC_Base_Body", "Std_Skin_Head", "normal", 0.2);
+    expect(text).toBe("CC_Base_Body/Std_Skin_Head normal weight set to 0.2.");
   });
 
   it("load_texture passes the channel and reports the file", async () => {

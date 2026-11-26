@@ -12,7 +12,7 @@ import { bridgeCall } from "../util.js";
 export type AllowlistProvider = () => AllowlistIndex;
 export const defaultAllowlistProvider: AllowlistProvider = () => new AllowlistIndex(loadAllowlist());
 
-const LOADABLE_TYPES = ["base", "clothes", "shoes", "hair", "accessory", "skin", "makeup"] as const;
+const LOADABLE_TYPES = ["base", "clothes", "shoes", "hair", "accessory", "skin", "makeup", "eye"] as const;
 
 export function formatItems(items: ItemList, allowlist?: AllowlistIndex): string {
   const lines = [`Avatar: ${items.avatar}`];

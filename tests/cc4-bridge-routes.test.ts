@@ -63,6 +63,8 @@ const CASES: Array<[string, () => Promise<unknown>, "GET" | "POST", string, unkn
   ["getShaderParameters", () => b.getShaderParameters("CC_Base_Body", "Std_Skin_Head"), "POST", "/material/shader/get", { mesh_name: "CC_Base_Body", material_name: "Std_Skin_Head" }],
   ["setOpacity", () => b.setOpacity("Canvas_shoes", "Canvas_shoes", 0), "POST", "/material/opacity/set",
     { mesh_name: "Canvas_shoes", material_name: "Canvas_shoes", opacity: 0 }],
+  ["setTextureWeight", () => b.setTextureWeight("CC_Base_Body", "Std_Skin_Head", "normal", 0.2), "POST", "/material/texture/weight",
+    { mesh_name: "CC_Base_Body", material_name: "Std_Skin_Head", channel: "normal", weight: 0.2 }],
   ["setShaderParameter", () => b.setShaderParameter("CC_Base_Body", "Std_Skin_Head", "Micro Roughness Scale", [0.4]), "POST", "/material/shader/set",
     { mesh_name: "CC_Base_Body", material_name: "Std_Skin_Head", parameter_name: "Micro Roughness Scale", values: [0.4] }],
   ["browseContent", () => b.browseContent("shoes"), "POST", "/content/browse", { folder_type: "shoes" }],

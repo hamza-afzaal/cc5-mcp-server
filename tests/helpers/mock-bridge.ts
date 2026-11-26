@@ -31,6 +31,8 @@ import type {
   TextureColorAdjust,
   ShaderParameters,
   SetOpacityResult,
+  SetTextureWeightResult,
+  TextureChannel,
   SetShaderParameterResult,
 } from "../../src/types.js";
 
@@ -96,6 +98,7 @@ export function createMockBridge(): MockBridge {
     setTextureColor: vi.fn<[string, string, TextureColorAdjust], Promise<SetTextureColorResult>>(),
     getShaderParameters: vi.fn<[string, string], Promise<ShaderParameters>>(),
     setOpacity: vi.fn<[string, string, number], Promise<SetOpacityResult>>(),
+    setTextureWeight: vi.fn<[string, string, TextureChannel, number], Promise<SetTextureWeightResult>>(),
     setShaderParameter: vi.fn<[string, string, string, number[]], Promise<SetShaderParameterResult>>(),
   };
 }
