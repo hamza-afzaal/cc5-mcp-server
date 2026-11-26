@@ -37,7 +37,8 @@ run lists them). **Always import the FBX and the JSON together** (CCiC).
 - **Floor:** heel joint 6.99 cm, ball 3.21 cm (his CC4 idle).
 - **Clothes in motion** (`cloth_check`, 2 bone influences, Stand Talk + Sit Talk):
   - No skin comes through the clothes (worst: 1 vertex, 2 mm).
-  - The **boot tops push up to 3 cm through the trouser hem** at the ankle (5–17 vertices). Please look in the headset.
+  - The check counts up to 17 boot vertices "through" the trouser hem at the ankle. Close-ups
+    (`characters\harold\renders\cloth\boots_*`) show the trouser hem resting on the boot, which is fine.
 - **Web:** `characters\harold\blender\web\harold.glb` (5.9 MB) is for the owner's web upload, not Unity.
 
 ## 2. Clip library (copy it yourself)
@@ -100,7 +101,6 @@ It's the same set and the same rules as the other five bodies:
    - Sitting_Idle;
    - the StandToSit seam into it;
    - the shirt hem and trousers when seated.
-2. The boot tops at the trouser hem (standing and seated).
-3. Skin and hair shine: the wrinkle normal is at half strength; tell us if the skin still reads wet.
-4. Talking and blinking with the face words: cough, warm, worried, sad.
-5. The Quest check, seated and standing: **this is the acceptance test.**
+2. Skin and hair shine: the wrinkle normal is at half strength; tell us if the skin still reads wet.
+3. Talking and blinking with the face words: cough, warm, worried, sad.
+4. The Quest check, seated and standing: **this is the acceptance test.**
