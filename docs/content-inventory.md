@@ -10,6 +10,8 @@ What's in `D:\Business\Reallusion\Reallusion Templates`, what we own, and what i
 - A **SessionStart hook** (`.claude/settings.json`) runs it at the start of every session and tells Claude when the library changed. It stays silent when nothing changed.
 - When it reports changes: catalog them here (what they are, what they're for, what's usable), run `python tools/content_scan.py --write`, and commit both files.
 
+**Not owned yet but wanted:** [content-wishlist.md](content-wishlist.md), the packs to buy at the next sale, plus what we can't buy and what we rejected.
+
 ## Ownership rule
 
 Being in the template folder doesn't mean you own it. Some items are previews with a cloud badge; AC Fiona, for example, gave "DRM Missing" and "Buy Now". **Before an item is used or marked `verified` in `assets/allowlist.json`, apply or load it and run `check_export_license`.** "Exportable" is the gate.
@@ -117,6 +119,31 @@ This is CC4's general **Media** content (`Media/`), not SkinGen. It doesn't fix 
 - Lite Hair Plus Female/Male Vol.1: 20 styles in the approved list (plain PBR card hair, cheap in VR).
 - New: DorothyJean RealisticHairV3 `Short_Style_001.cchair`. Check its triangles, transparency layers and license before using it.
 
+## Black Friday 2026 packs (installed 2026-11-26, CXRP-934)
+
+Bought by the owner for the CXRP-805 roster. Each item is `verified: false` in the allowlist until it's been loaded onto an avatar and passed `check_export_license`.
+
+- **Kevin Relaxed Pant & Shirt** (BBAlley, for CC4 Kevin):
+  - `Cloth/Pants/BBAlley/Kevin_Relaxed_Pant_&_Shirt/`: relaxed pants in black and blue, plus a belt.
+  - `Cloth/Shirts/…`: untucked shirts in **Navy** and **Red** (plain), Blue Plaid, Messy Plaid and Floral. The plaids and the floral shimmer on Quest, so prefer the plain ones.
+  - `Cloth/Shoes/…`: boots in black and brown.
+- **CC Knitwear Vol. 1** (ToKoMotion), `Cloth/Shirts/ToKoMotion/Knitwear/`:
+  - Cardigans: Button Through and Zip Through, each in **HQ and LQ**, plus bonus open and closed versions.
+  - Sweaters: Crew Neck, Slim Roll Neck and Standing Collar, each in HQ and LQ.
+  - **Use LQ for Quest.** The pack has base garments only, so recolour them.
+- **Lite Hair Plus Elder Vol. 1** (Reallusion), `Hair/Group/Lite Hair Plus Elder Vol.1/`: 10 styles: Clean Crown, Curly Bob, Edge Curling Bob, Flipped Bangs Bob, Fluffy Pixie, High Hairline, Horseshoe Shape, Layered Pixie, Receding Hairline, Wavy Horseshoe. Cheap card hair; materials are in `Media/Material/Lite Hair Plus Elder Vol.1/`.
+- **Medical Combo** (BBAlley, CC3+ Neutral):
+  - `Cloth/Full-body/BBAlley/Patient_Gowns/`: male and female gowns in Blue Pattern, Green and White Pattern, plus wristbands, casts in five colours, and head, cross and cheek bandages (plain or with blood).
+  - `Cloth/Shoes/BBAlley/Patient_Gowns/`: slippers, which come as **separate left and right items**, in beige, blue and green.
+  - Lab coats (`Male_Labcoats`, `Female_Labcoat`, in `Coats` and `Full-body`).
+  - Medical outfits / scrubs (`Medical_Male`, `Medical_Female`, styles 1 and 2), with head accessories (caps) and gloves. For NPCs (CXRP-870).
+- **Kevin Hoodie & Jogger** (BBAlley, for CC4 Kevin): hoodies in three versions (no hood, hood down, hood up) and joggers, each in six colours (Black, Black-Red, Blue, Green, Navy, Purple), plus shoes.
+- **Stylish Pants V1** (Dorothy Jean), `Cloth/Pants/DorothyJean/StylishPantsV1/Style1–6`: women's trousers. **Don't use Style 1 or Style 5**: they're ripped, which means alpha holes. Check the hem with flat shoes; the pack was styled with heels.
+
+**Side effect:** the install emptied `Animation/Motion/{1.Human Male,2.Human Female}/Move`. The allowlisted Walk Relaxed clips are missing until CC4's built-in motions are downloaded again in the Content Manager.
+
+Packs we still want are in [content-wishlist.md](content-wishlist.md).
+
 ## Clothing
 
-No new clothing was downloaded. The owned library is 129 `.ccCloth` + 27 `.ccShoes` items (see `Cloth/`). Casual women's options include Fit shirts, Layered sweater, Turtleneck sweater, Rolled sleeves shirt, Slim Jeans, Slim fit pants, Knee length skirt, Sport sneakers, and coats. **Run the license check on each before use.**
+No new clothing was downloaded before Black Friday 2026. The owned library is 129 `.ccCloth` + 27 `.ccShoes` items (see `Cloth/`). Casual women's options include Fit shirts, Layered sweater, Turtleneck sweater, Rolled sleeves shirt, Slim Jeans, Slim fit pants, Knee length skirt, Sport sneakers, and coats. **Run the license check on each before use.**

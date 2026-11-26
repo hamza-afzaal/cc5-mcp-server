@@ -1,6 +1,6 @@
 {
  "templates": "D:\\Business\\Reallusion\\Reallusion Templates",
- "scanned": "2026-10-07 15:08",
+ "scanned": "2026-11-26 10:26",
  "folders": {
   "Accessory/Arm/Actor Group": {
    "files": {
@@ -15,6 +15,36 @@
   "Accessory/Head": {
    "files": {
     ".ccacc": 10
+   }
+  },
+  "Accessory/Head/BBAlley/Female_Labcoat": {
+   "files": {
+    ".ccacc": 5
+   }
+  },
+  "Accessory/Head/BBAlley/Male_Labcoats": {
+   "files": {
+    ".ccacc": 5
+   }
+  },
+  "Accessory/Head/BBAlley/Medical_Female/Style_1": {
+   "files": {
+    ".ccacc": 4
+   }
+  },
+  "Accessory/Head/BBAlley/Medical_Female/Style_2": {
+   "files": {
+    ".ccacc": 5
+   }
+  },
+  "Accessory/Head/BBAlley/Medical_Male/Style_1": {
+   "files": {
+    ".ccacc": 5
+   }
+  },
+  "Accessory/Head/BBAlley/Medical_Male/Style_2": {
+   "files": {
+    ".ccacc": 7
    }
   },
   "Accessory/Head/CC3": {
@@ -472,11 +502,6 @@
     ".rlmotion": 4
    }
   },
-  "Animation/Motion/1.Human Male/Move": {
-   "files": {
-    ".rlmotion": 6
-   }
-  },
   "Animation/Motion/1.Human Male/Perform": {
    "files": {
     ".rlmotion": 9
@@ -490,11 +515,6 @@
   "Animation/Motion/2.Human Female/Idle": {
    "files": {
     ".rlmotion": 2
-   }
-  },
-  "Animation/Motion/2.Human Female/Move": {
-   "files": {
-    ".rlmotion": 6
    }
   },
   "Animation/Motion/2.Human Female/Perform": {
@@ -677,14 +697,64 @@
     ".cccloth": 8
    }
   },
+  "Cloth/Coats/BBAlley/Female_Labcoat": {
+   "files": {
+    ".cccloth": 6
+   }
+  },
+  "Cloth/Coats/BBAlley/Male_Labcoats": {
+   "files": {
+    ".cccloth": 7
+   }
+  },
   "Cloth/Coats/CC3": {
    "files": {
     ".cccloth": 1
    }
   },
+  "Cloth/Full-body/BBAlley/Female_Labcoat": {
+   "files": {
+    ".cccloth": 6
+   }
+  },
+  "Cloth/Full-body/BBAlley/Male_Labcoats": {
+   "files": {
+    ".cccloth": 9
+   }
+  },
+  "Cloth/Full-body/BBAlley/Medical_Male/Style_2": {
+   "files": {
+    ".cccloth": 6
+   }
+  },
+  "Cloth/Full-body/BBAlley/Patient_Gowns": {
+   "files": {
+    ".cccloth": 12
+   }
+  },
+  "Cloth/Full-body/BBAlley/Patient_Gowns/Female_Gowns": {
+   "files": {
+    ".cccloth": 5
+   }
+  },
+  "Cloth/Full-body/BBAlley/Patient_Gowns/Male_Gowns": {
+   "files": {
+    ".cccloth": 5
+   }
+  },
   "Cloth/Full-body/CC3": {
    "files": {
     ".cccloth": 1
+   }
+  },
+  "Cloth/Gloves/BBAlley/Female_Labcoat": {
+   "files": {
+    ".ccgloves": 1
+   }
+  },
+  "Cloth/Gloves/BBAlley/Medical_Female": {
+   "files": {
+    ".ccgloves": 2
    }
   },
   "Cloth/Others": {
@@ -696,6 +766,16 @@
    "files": {
     ".cccloth": 7,
     ".ccshoes": 1
+   }
+  },
+  "Cloth/Others/BBAlley/Male_Labcoats": {
+   "files": {
+    ".ccgloves": 1
+   }
+  },
+  "Cloth/Others/BBAlley/Medical_Male": {
+   "files": {
+    ".ccgloves": 2
    }
   },
   "Cloth/Others/CC3": {
@@ -727,29 +807,144 @@
     ".cccloth": 17
    }
   },
+  "Cloth/Pants/BBAlley/Kevin_Basics/Kevin_Hoodie_&_Jogger": {
+   "files": {
+    ".cccloth": 7
+   }
+  },
+  "Cloth/Pants/BBAlley/Kevin_Relaxed_Pant_&_Shirt": {
+   "files": {
+    ".cccloth": 5
+   }
+  },
+  "Cloth/Pants/BBAlley/Medical_Female/Style_1": {
+   "files": {
+    ".cccloth": 6
+   }
+  },
+  "Cloth/Pants/BBAlley/Medical_Female/Style_2": {
+   "files": {
+    ".cccloth": 5
+   }
+  },
+  "Cloth/Pants/BBAlley/Medical_Male/Style_1": {
+   "files": {
+    ".cccloth": 5
+   }
+  },
+  "Cloth/Pants/BBAlley/Medical_Male/Style_2": {
+   "files": {
+    ".cccloth": 2
+   }
+  },
   "Cloth/Pants/CC3": {
    "files": {
     ".cccloth": 1
    }
   },
+  "Cloth/Pants/DorothyJean/StylishPantsV1": {
+   "files": {
+    ".cccloth": 6
+   }
+  },
   "Cloth/Shirts": {
    "files": {
-    ".cccloth": 33
+    ".cccloth": 31
+   }
+  },
+  "Cloth/Shirts/BBAlley/Kevin_Basics/Kevin_Hoodie_&_Joggers": {
+   "files": {
+    ".cccloth": 21
+   }
+  },
+  "Cloth/Shirts/BBAlley/Kevin_Relaxed_Pant_&_Shirt": {
+   "files": {
+    ".cccloth": 6
+   }
+  },
+  "Cloth/Shirts/BBAlley/Medical_Female/Style_1": {
+   "files": {
+    ".cccloth": 9
+   }
+  },
+  "Cloth/Shirts/BBAlley/Medical_Female/Style_2": {
+   "files": {
+    ".cccloth": 11
+   }
+  },
+  "Cloth/Shirts/BBAlley/Medical_Male/Style_1": {
+   "files": {
+    ".cccloth": 10
+   }
+  },
+  "Cloth/Shirts/BBAlley/Medical_Male/Style_2": {
+   "files": {
+    ".cccloth": 3
    }
   },
   "Cloth/Shirts/CC3": {
+   "files": {
+    ".cccloth": 8
+   }
+  },
+  "Cloth/Shirts/ToKoMotion/Knitwear/Cardigans/Bases": {
+   "files": {
+    ".cccloth": 4
+   }
+  },
+  "Cloth/Shirts/ToKoMotion/Knitwear/Cardigans/Bases/Bonus": {
+   "files": {
+    ".cccloth": 5
+   }
+  },
+  "Cloth/Shirts/ToKoMotion/Knitwear/Sweaters/Bases": {
    "files": {
     ".cccloth": 6
    }
   },
   "Cloth/Shoes": {
    "files": {
-    ".ccshoes": 15
+    ".ccshoes": 16
+   }
+  },
+  "Cloth/Shoes/BBAlley/Female_Labcoat": {
+   "files": {
+    ".ccshoes": 3
+   }
+  },
+  "Cloth/Shoes/BBAlley/Kevin_Basics/Kevin_Hoodie_&_Jogger": {
+   "files": {
+    ".ccshoes": 4
+   }
+  },
+  "Cloth/Shoes/BBAlley/Kevin_Relaxed_Pant_&_Shirt": {
+   "files": {
+    ".ccshoes": 3
+   }
+  },
+  "Cloth/Shoes/BBAlley/Male_Labcoats": {
+   "files": {
+    ".ccshoes": 2
+   }
+  },
+  "Cloth/Shoes/BBAlley/Medical_Male": {
+   "files": {
+    ".ccshoes": 1
+   }
+  },
+  "Cloth/Shoes/BBAlley/Patient_Gowns": {
+   "files": {
+    ".ccshoes": 6
    }
   },
   "Cloth/Shoes/CC3": {
    "files": {
     ".ccshoes": 8
+   }
+  },
+  "Cloth/Shoes/Medical_Female": {
+   "files": {
+    ".ccshoes": 1
    }
   },
   "Cloth/Skirts": {
@@ -825,6 +1020,11 @@
   "Hair/Group/Hair/Stylized": {
    "files": {
     ".rlhair": 2
+   }
+  },
+  "Hair/Group/Lite Hair Plus Elder Vol.1": {
+   "files": {
+    ".rlhair": 10
    }
   },
   "Hair/Group/Lite Hair Plus Female Vol.1": {
@@ -1342,6 +1542,56 @@
   "Media/Material/Beard": {
    "files": {
     ".imtl": 4
+   }
+  },
+  "Media/Material/Lite Hair Plus Elder Vol.1/Clean Crown": {
+   "files": {
+    ".imtl": 6
+   }
+  },
+  "Media/Material/Lite Hair Plus Elder Vol.1/Curly Bob": {
+   "files": {
+    ".imtl": 6
+   }
+  },
+  "Media/Material/Lite Hair Plus Elder Vol.1/Edge Curling Bob": {
+   "files": {
+    ".imtl": 6
+   }
+  },
+  "Media/Material/Lite Hair Plus Elder Vol.1/Flipped Bangs Bob": {
+   "files": {
+    ".imtl": 6
+   }
+  },
+  "Media/Material/Lite Hair Plus Elder Vol.1/Fluffy Pixie": {
+   "files": {
+    ".imtl": 6
+   }
+  },
+  "Media/Material/Lite Hair Plus Elder Vol.1/High Hairline": {
+   "files": {
+    ".imtl": 6
+   }
+  },
+  "Media/Material/Lite Hair Plus Elder Vol.1/Horseshoe Shape": {
+   "files": {
+    ".imtl": 6
+   }
+  },
+  "Media/Material/Lite Hair Plus Elder Vol.1/Layered Pixie": {
+   "files": {
+    ".imtl": 6
+   }
+  },
+  "Media/Material/Lite Hair Plus Elder Vol.1/Receding Hairline": {
+   "files": {
+    ".imtl": 6
+   }
+  },
+  "Media/Material/Lite Hair Plus Elder Vol.1/Wavy Horseshoe": {
+   "files": {
+    ".imtl": 6
    }
   },
   "Media/Material/Lite Hair Plus Female Vol.1/Double Tied Wavy": {

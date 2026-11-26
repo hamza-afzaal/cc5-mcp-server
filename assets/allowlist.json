@@ -1868,7 +1868,7 @@
    "exportable": true,
    "scene_names": [],
    "verified": false,
-   "notes": "CXRP-720 Carter outfit candidate"
+   "notes": "CXRP-720 Carter outfit candidate | 2026-11-27: women's cropped shirt (bare midriff); not for male avatars"
   },
   {
    "id": "clothes/rolled_sleeves_shirt_a1",
@@ -2119,6 +2119,506 @@
    "scene_names": [],
    "verified": false,
    "notes": "CXRP-720 Carter outfit candidate"
+  },
+  {
+   "id": "skin/rhs_base_male_old",
+   "type": "skin",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Skin/Skin Base/Realistic Human Skin/Male Old.ccSkinGenPreset",
+   "license": "reallusion content, Realistic Human Skin pack (Extended licence, order 11236583); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": true,
+   "notes": "CXRP-941 Harold skin base | 2026-11-27: applied to Harold (CXRP-941), check_export_license exportable (avatar + item)"
+  },
+  {
+   "id": "makeup/brow_human_anatomy_male_old",
+   "type": "makeup",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Makeup/Eyebrow/Human Anatomy/Male Old.ccSkinGenPreset",
+   "license": "reallusion content, Realistic Human Skin pack (Extended licence, order 11236583); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": true,
+   "notes": "CXRP-941 Harold brows; run preset_refs first | 2026-11-27: applied to Harold (CXRP-941), check_export_license exportable (avatar + item)"
+  },
+  {
+   "id": "skin/rhs_aged_wrinkle_m_heavy",
+   "type": "skin",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Skin/Normal Effects/2_Body/Realistic Human Skin/2_Aged Wrinkle/Wrinkle M 3Heavy.ccSkinGenPreset",
+   "license": "reallusion content, Realistic Human Skin pack (Extended licence, order 11236583); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": true,
+   "notes": "CXRP-941 Harold, 82 | 2026-11-27: applied to Harold (CXRP-941), check_export_license exportable (avatar + item)"
+  },
+  {
+   "id": "skin/rhs_aged_wrinkle_m_medium",
+   "type": "skin",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Skin/Normal Effects/2_Body/Realistic Human Skin/2_Aged Wrinkle/Wrinkle M 2Medium.ccSkinGenPreset",
+   "license": "reallusion content, Realistic Human Skin pack (Extended licence, order 11236583); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": false,
+   "notes": "older male, lighter alternative"
+  },
+  {
+   "id": "skin/rhs_face_old_freckle",
+   "type": "skin",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Skin/Blemish/1_Freckle/Realistic Human Skin/Face Old Freckle.ccSkinGenPreset",
+   "license": "reallusion content, Realistic Human Skin pack (Extended licence, order 11236583); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": true,
+   "notes": "CXRP-941 Harold facial age spots | 2026-11-27: applied to Harold (CXRP-941), check_export_license exportable (avatar + item)"
+  },
+  {
+   "id": "skin/rhs_age_spot_light",
+   "type": "skin",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Skin/Blemish/1_Freckle/Realistic Human Skin/Age Spot Light.ccSkinGenPreset",
+   "license": "reallusion content, Realistic Human Skin pack (Extended licence, order 11236583); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": false,
+   "notes": "age spots"
+  },
+  {
+   "id": "hair/elder_receding_hairline",
+   "type": "hair",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Hair/Group/Lite Hair Plus Elder Vol.1/Receding Hairline.rlHair",
+   "license": "reallusion content, bought 2026-11-26 Black Friday (owner); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [
+    "Receding Hairline"
+   ],
+   "verified": true,
+   "notes": "Lite Hair Plus Elder Vol.1; Harold candidate | 2026-11-27: applied to Harold (CXRP-941), check_export_license exportable (avatar + item)"
+  },
+  {
+   "id": "hair/elder_horseshoe_shape",
+   "type": "hair",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Hair/Group/Lite Hair Plus Elder Vol.1/Horseshoe Shape.rlHair",
+   "license": "reallusion content, bought 2026-11-26 Black Friday (owner); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": false,
+   "notes": "Lite Hair Plus Elder Vol.1; Harold candidate"
+  },
+  {
+   "id": "hair/elder_wavy_horseshoe",
+   "type": "hair",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Hair/Group/Lite Hair Plus Elder Vol.1/Wavy Horseshoe.rlHair",
+   "license": "reallusion content, bought 2026-11-26 Black Friday (owner); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": false,
+   "notes": "Lite Hair Plus Elder Vol.1"
+  },
+  {
+   "id": "hair/elder_high_hairline",
+   "type": "hair",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Hair/Group/Lite Hair Plus Elder Vol.1/High Hairline.rlHair",
+   "license": "reallusion content, bought 2026-11-26 Black Friday (owner); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": false,
+   "notes": "Lite Hair Plus Elder Vol.1"
+  },
+  {
+   "id": "hair/elder_clean_crown",
+   "type": "hair",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Hair/Group/Lite Hair Plus Elder Vol.1/Clean Crown.rlHair",
+   "license": "reallusion content, bought 2026-11-26 Black Friday (owner); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": false,
+   "notes": "Lite Hair Plus Elder Vol.1"
+  },
+  {
+   "id": "clothes/relaxed_shirt_navy",
+   "type": "clothes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Shirts/BBAlley/Kevin_Relaxed_Pant_&_Shirt/Shirt_Untucked_Navy.ccCloth",
+   "license": "reallusion content, bought 2026-11-26 Black Friday (owner); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [
+    "Shirt_Untucked_Navy"
+   ],
+   "verified": true,
+   "notes": "Kevin Relaxed Pant & Shirt; plain (no check aliasing); Harold | 2026-11-27: applied to Harold (CXRP-941), check_export_license exportable (avatar + item)"
+  },
+  {
+   "id": "clothes/relaxed_shirt_red",
+   "type": "clothes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Shirts/BBAlley/Kevin_Relaxed_Pant_&_Shirt/Shirt_Untucked_Red.ccCloth",
+   "license": "reallusion content, bought 2026-11-26 Black Friday (owner); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": false,
+   "notes": "Kevin Relaxed Pant & Shirt; plain; Tyler candidate | 2026-11-27: despite the name it's a loud red/purple geometric print; shimmers on Quest, avoid"
+  },
+  {
+   "id": "clothes/relaxed_pant_black",
+   "type": "clothes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Pants/BBAlley/Kevin_Relaxed_Pant_&_Shirt/Pants_Relaxed_Fit_Black.ccCloth",
+   "license": "reallusion content, bought 2026-11-26 Black Friday (owner); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [
+    "Pants_Relaxed_Fit_Black"
+   ],
+   "verified": true,
+   "notes": "Kevin Relaxed Pant & Shirt | 2026-11-27: applied to Harold (CXRP-941), check_export_license exportable (avatar + item)"
+  },
+  {
+   "id": "clothes/relaxed_pant_blue",
+   "type": "clothes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Pants/BBAlley/Kevin_Relaxed_Pant_&_Shirt/Pants_Relaxed_Fit_Blue.ccCloth",
+   "license": "reallusion content, bought 2026-11-26 Black Friday (owner); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": false,
+   "notes": "Kevin Relaxed Pant & Shirt"
+  },
+  {
+   "id": "clothes/cardigan_button_lq",
+   "type": "clothes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Shirts/ToKoMotion/Knitwear/Cardigans/Bases/Button Through Cardigan LQ.cccloth",
+   "license": "reallusion content, bought 2026-11-26 Black Friday (owner); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [
+    "Cardigan02_LQ"
+   ],
+   "verified": false,
+   "notes": "CC Knitwear Vol.1, LQ = VR-friendly; Harold | 2026-11-27: on Harold the upper arms poke through and it clips under a loose shirt; needs fit work"
+  },
+  {
+   "id": "clothes/cardigan_zip_lq",
+   "type": "clothes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Shirts/ToKoMotion/Knitwear/Cardigans/Bases/Zip Through Cardigan LQ.cccloth",
+   "license": "reallusion content, bought 2026-11-26 Black Friday (owner); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": false,
+   "notes": "CC Knitwear Vol.1, LQ"
+  },
+  {
+   "id": "clothes/cardigan_button_open",
+   "type": "clothes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Shirts/ToKoMotion/Knitwear/Cardigans/Bases/Bonus/Button Through Fully Opened.cccloth",
+   "license": "reallusion content, bought 2026-11-26 Black Friday (owner); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": false,
+   "notes": "CC Knitwear Vol.1, open cardigan"
+  },
+  {
+   "id": "clothes/gown_male_white_pattern",
+   "type": "clothes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Full-body/BBAlley/Patient_Gowns/Male_Gowns/Gown_White_Pattern.ccCloth",
+   "license": "reallusion content, bought 2026-11-26 Black Friday (owner); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": false,
+   "notes": "Medical Combo; Harold gown"
+  },
+  {
+   "id": "clothes/gown_male_blue_pattern",
+   "type": "clothes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Full-body/BBAlley/Patient_Gowns/Male_Gowns/Gown_Blue_Pattern.ccCloth",
+   "license": "reallusion content, bought 2026-11-26 Black Friday (owner); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": false,
+   "notes": "Medical Combo"
+  },
+  {
+   "id": "clothes/wristband_male",
+   "type": "clothes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Full-body/BBAlley/Patient_Gowns/Male_Gowns/Wristband_Male.ccCloth",
+   "license": "reallusion content, bought 2026-11-26 Black Friday (owner); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": false,
+   "notes": "Medical Combo"
+  },
+  {
+   "id": "shoes/slipper_l_beige",
+   "type": "shoes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Shoes/BBAlley/Patient_Gowns/Slipper_L_Beige.ccShoes",
+   "license": "reallusion content, bought 2026-11-26 Black Friday (owner); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": false,
+   "notes": "Medical Combo; slippers come as separate L/R | 2026-11-27: L and R are separate .ccShoes and CC4 holds one shoe item, so loading R replaces L. A pair needs a Blender mirror into one garment FBX"
+  },
+  {
+   "id": "shoes/slipper_r_beige",
+   "type": "shoes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Shoes/BBAlley/Patient_Gowns/Slipper_R_Beige.ccShoes",
+   "license": "reallusion content, bought 2026-11-26 Black Friday (owner); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": false,
+   "notes": "Medical Combo | 2026-11-27: L and R are separate .ccShoes and CC4 holds one shoe item, so loading R replaces L. A pair needs a Blender mirror into one garment FBX"
+  },
+  {
+   "id": "shoes/relaxed_boots_brown",
+   "type": "shoes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Shoes/BBAlley/Kevin_Relaxed_Pant_&_Shirt/Boots_Brown.ccShoes",
+   "license": "reallusion content, bought 2026-11-26 Black Friday (owner); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [
+    "Boots_Brown"
+   ],
+   "verified": true,
+   "notes": "Kevin Relaxed Pant & Shirt | 2026-11-27: applied to Harold (CXRP-941), check_export_license exportable (avatar + item)"
+  },
+  {
+   "id": "motion/male_sit_talk",
+   "type": "motion",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Animation/Motion/1.Human Male/Perform/Sit Talk.rlMotion",
+   "license": "cc4-bundled template content (owner cleared 2026-09-30); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": false,
+   "notes": "seated talking, male; Harold"
+  },
+  {
+   "id": "skin/rhs_base_male_african",
+   "type": "skin",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Skin/Skin Base/Realistic Human Skin/Male African.ccSkinGenPreset",
+   "license": "reallusion content, Realistic Human Skin pack (Extended licence, order 11236583); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": false,
+   "notes": "darker male skin base"
+  },
+  {
+   "id": "skin/rhs_base_female_asian",
+   "type": "skin",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Skin/Skin Base/Realistic Human Skin/Female Asian.ccSkinGenPreset",
+   "license": "reallusion content, Realistic Human Skin pack (Extended licence, order 11236583); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": false,
+   "notes": "female skin base"
+  },
+  {
+   "id": "skin/rhs_base_male_athletic",
+   "type": "skin",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Skin/Skin Base/Realistic Human Skin/Male Athletic.ccSkinGenPreset",
+   "license": "reallusion content, Realistic Human Skin pack (Extended licence, order 11236583); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": false,
+   "notes": "male skin base"
+  },
+  {
+   "id": "skin/rhs_base_male_thin",
+   "type": "skin",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Skin/Skin Base/Realistic Human Skin/Male Thin.ccSkinGenPreset",
+   "license": "reallusion content, Realistic Human Skin pack (Extended licence, order 11236583); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": false,
+   "notes": "male skin base"
+  },
+  {
+   "id": "skin/rhs_face_acne_few_black",
+   "type": "skin",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Skin/Blemish/3_Acne/Realistic Human Skin/Face Acne Few Black.ccSkinGenPreset",
+   "license": "reallusion content, Realistic Human Skin pack (Extended licence, order 11236583); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": false,
+   "notes": "teen acne, darker skin"
+  },
+  {
+   "id": "skin/face_acne_few",
+   "type": "skin",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Skin/Blemish/3_Acne/Face Acne Few.ccSkinGenPreset",
+   "license": "cc4-bundled template content (owner cleared 2026-09-30); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": false,
+   "notes": "teen acne"
+  },
+  {
+   "id": "clothes/kevin_hood_down_navy",
+   "type": "clothes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Shirts/BBAlley/Kevin_Basics/Kevin_Hoodie_&_Joggers/Kevin_Hood_Down_Navy.ccCloth",
+   "license": "reallusion content, bought 2026-11-26 Black Friday (owner); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": false,
+   "notes": "Kevin Hoodie & Jogger"
+  },
+  {
+   "id": "clothes/kevin_hood_down_green",
+   "type": "clothes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Shirts/BBAlley/Kevin_Basics/Kevin_Hoodie_&_Joggers/Kevin_Hood_Down_Green.ccCloth",
+   "license": "reallusion content, bought 2026-11-26 Black Friday (owner); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": false,
+   "notes": "Kevin Hoodie & Jogger | 2026-11-27: camo print, avoid"
+  },
+  {
+   "id": "clothes/kevin_hoodie_purple",
+   "type": "clothes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Shirts/BBAlley/Kevin_Basics/Kevin_Hoodie_&_Joggers/Kevin_Hoodie_Purple.ccCloth",
+   "license": "reallusion content, bought 2026-11-26 Black Friday (owner); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": false,
+   "notes": "Kevin Hoodie & Jogger"
+  },
+  {
+   "id": "clothes/kevin_hoodie_green",
+   "type": "clothes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Shirts/BBAlley/Kevin_Basics/Kevin_Hoodie_&_Joggers/Kevin_Hoodie_Green.ccCloth",
+   "license": "reallusion content, bought 2026-11-26 Black Friday (owner); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": false,
+   "notes": "Kevin Hoodie & Jogger | 2026-11-27: bright green camo print, avoid"
+  },
+  {
+   "id": "clothes/kevin_joggers_black",
+   "type": "clothes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Pants/BBAlley/Kevin_Basics/Kevin_Hoodie_&_Jogger/Kevin_Joggers_Black.ccCloth",
+   "license": "reallusion content, bought 2026-11-26 Black Friday (owner); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": false,
+   "notes": "Kevin Hoodie & Jogger | 2026-11-27: fine pinstripe, shimmers on Quest; prefer navy"
+  },
+  {
+   "id": "clothes/kevin_joggers_navy",
+   "type": "clothes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Pants/BBAlley/Kevin_Basics/Kevin_Hoodie_&_Jogger/Kevin_Joggers_Navy.ccCloth",
+   "license": "reallusion content, bought 2026-11-26 Black Friday (owner); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": false,
+   "notes": "Kevin Hoodie & Jogger"
+  },
+  {
+   "id": "clothes/kevin_joggers_purple",
+   "type": "clothes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Pants/BBAlley/Kevin_Basics/Kevin_Hoodie_&_Jogger/Kevin_Joggers_Purple.ccCloth",
+   "license": "reallusion content, bought 2026-11-26 Black Friday (owner); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": false,
+   "notes": "Kevin Hoodie & Jogger"
+  },
+  {
+   "id": "shoes/kevin_sneakers_white_black",
+   "type": "shoes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Shoes/BBAlley/Kevin_Basics/Kevin_Hoodie_&_Jogger/Kevin_Sneakers_White-Black.ccShoes",
+   "license": "reallusion content, bought 2026-11-26 Black Friday (owner); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": false,
+   "notes": "Kevin Hoodie & Jogger"
+  },
+  {
+   "id": "shoes/kevin_sneakers_white_purple",
+   "type": "shoes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Shoes/BBAlley/Kevin_Basics/Kevin_Hoodie_&_Jogger/Kevin_Sneakers_White-Purple.ccShoes",
+   "license": "reallusion content, bought 2026-11-26 Black Friday (owner); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": false,
+   "notes": "Kevin Hoodie & Jogger"
+  },
+  {
+   "id": "shoes/kevin_sneakers_white_blue",
+   "type": "shoes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Shoes/BBAlley/Kevin_Basics/Kevin_Hoodie_&_Jogger/Kevin_Sneakers_White-Blue.ccShoes",
+   "license": "reallusion content, bought 2026-11-26 Black Friday (owner); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": false,
+   "notes": "Kevin Hoodie & Jogger"
+  },
+  {
+   "id": "clothes/rocker_jeans",
+   "type": "clothes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Pants/Rocker Jeans.ccCloth",
+   "license": "cc4-bundled template content (owner cleared 2026-09-30); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": false,
+   "notes": "owned, unused until Tyler"
+  },
+  {
+   "id": "shoes/relaxed_boots_black",
+   "type": "shoes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Shoes/BBAlley/Kevin_Relaxed_Pant_&_Shirt/Boots_Black.ccShoes",
+   "license": "reallusion content, bought 2026-11-26 Black Friday (owner); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": false,
+   "notes": "Kevin Relaxed Pant & Shirt"
+  },
+  {
+   "id": "clothes/kevin_hoodie_navy",
+   "type": "clothes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Shirts/BBAlley/Kevin_Basics/Kevin_Hoodie_&_Joggers/Kevin_Hoodie_Navy.ccCloth",
+   "license": "reallusion content, bought 2026-11-26 Black Friday (owner); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": false,
+   "notes": "Kevin Hoodie & Jogger. The Hood_Down/Hood_Up items are only the hood; wear them with a Kevin_Hoodie_* body | 2026-11-27: navy with a gold '45' and sleeve stripes; plain body (scene name Kevin_Hoodie_Blue)"
+  },
+  {
+   "id": "clothes/kevin_hoodie_black",
+   "type": "clothes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Shirts/BBAlley/Kevin_Basics/Kevin_Hoodie_&_Joggers/Kevin_Hoodie_Black.ccCloth",
+   "license": "reallusion content, bought 2026-11-26 Black Friday (owner); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": false,
+   "notes": "Kevin Hoodie & Jogger. The Hood_Down/Hood_Up items are only the hood; wear them with a Kevin_Hoodie_* body | 2026-11-27: fine knit grid texture; check on headset"
+  },
+  {
+   "id": "clothes/kevin_joggers_green",
+   "type": "clothes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Pants/BBAlley/Kevin_Basics/Kevin_Hoodie_&_Jogger/Kevin_Joggers_Green.ccCloth",
+   "license": "reallusion content, bought 2026-11-26 Black Friday (owner); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": false,
+   "notes": "Kevin Hoodie & Jogger. The Hood_Down/Hood_Up items are only the hood; wear them with a Kevin_Hoodie_* body | 2026-11-27: bright green camo print, avoid"
+  },
+  {
+   "id": "clothes/kevin_joggers_blue",
+   "type": "clothes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Pants/BBAlley/Kevin_Basics/Kevin_Hoodie_&_Jogger/Kevin_Joggers_Blue.ccCloth",
+   "license": "reallusion content, bought 2026-11-26 Black Friday (owner); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": false,
+   "notes": "Kevin Hoodie & Jogger. The Hood_Down/Hood_Up items are only the hood; wear them with a Kevin_Hoodie_* body | 2026-11-27: patterned blue print, avoid"
+  },
+  {
+   "id": "skin/default_male_clean",
+   "type": "skin",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Skin/Skin Base/Default Male Clean.ccSkinGenPreset",
+   "license": "cc4-bundled template content (owner cleared 2026-09-30); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": false,
+   "notes": "young clean male skin base"
+  },
+  {
+   "id": "skin/default_female_clean",
+   "type": "skin",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Skin/Skin Base/Default Female Clean.ccSkinGenPreset",
+   "license": "cc4-bundled template content (owner cleared 2026-09-30); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": false,
+   "notes": "young clean female skin base"
   }
  ]
 }
