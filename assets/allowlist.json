@@ -586,7 +586,8 @@
    "scene_names": [
     "Fit shirts"
    ],
-   "verified": true
+   "verified": true,
+   "notes": " | 2026-11-27: plain light-blue women's-cut button shirt; Jayden's mother (license checked on Camila)"
   },
   {
    "id": "clothes/turtleneck_sweater",
@@ -619,7 +620,8 @@
    "scene_names": [
     "Slim fit pants"
    ],
-   "verified": true
+   "verified": true,
+   "notes": " | 2026-11-27: grey windowpane check (shimmer risk); texture colour adjustment has no visible effect on it"
   },
   {
    "id": "clothes/slim_fit_pants_a1",
@@ -2028,7 +2030,7 @@
    "exportable": true,
    "scene_names": [],
    "verified": false,
-   "notes": "CXRP-720 Carter outfit candidate"
+   "notes": "CXRP-720 Carter outfit candidate | 2026-11-27: cropped (bare midriff) beige plaid; avoid unless under a coat"
   },
   {
    "id": "clothes/turtleneck_sweater_a4",
@@ -2097,7 +2099,7 @@
    "license": "reallusion content (owner cleared 2026-09-30); check_export_license pending",
    "exportable": true,
    "scene_names": [],
-   "verified": false,
+   "verified": true,
    "notes": "CXRP-720 Carter outfit candidate"
   },
   {
@@ -2296,7 +2298,7 @@
    "exportable": true,
    "scene_names": [],
    "verified": false,
-   "notes": "CC Knitwear Vol.1, LQ"
+   "notes": "CC Knitwear Vol.1, LQ | 2026-11-27: on Kevin: holes at the shoulders like the crew sweater; avoid"
   },
   {
    "id": "clothes/cardigan_button_open",
@@ -2626,7 +2628,7 @@
    "path": "D:/Business/Reallusion/Reallusion Templates/Actor/Eye/Human Anatomy/Male African.ccEye",
    "license": "cc4-bundled",
    "exportable": true,
-   "verified": false,
+   "verified": true,
    "notes": "Jayden (CXRP-916): brown iris matching the Male African skin. Loaded with CC4's Replace (load_item answers the Replace / Material Only dialog in silent mode, 2026-11-27)."
   },
   {
@@ -2662,7 +2664,7 @@
    "path": "D:/Business/Reallusion/Reallusion Templates/Skin/Skin Base/Realistic Human Skin/Female African.ccSkinGenPreset",
    "license": "reallusion",
    "exportable": true,
-   "verified": false,
+   "verified": true,
    "notes": "Realistic Human Skin, Female African base (preset_refs: 0 missing). NPC nurse (CXRP-870)"
   },
   {
@@ -2744,7 +2746,7 @@
    "license": "marketplace",
    "exportable": true,
    "verified": false,
-   "notes": "CC Knitwear Vol.1, LQ (VR-friendly). NPC family member | 2026-11-27: on Camila's base the shoulders and chest poke through (like the LQ cardigan on Harold); avoid until fitted"
+   "notes": "CC Knitwear Vol.1, LQ (VR-friendly). NPC family member | 2026-11-27: on Camila's base the shoulders and chest poke through (like the LQ cardigan on Harold); avoid until fitted | 2026-11-27: on Kevin too: holes at the shoulders (LQ knit); avoid"
   },
   {
    "id": "clothes/stylish_pants_2",
@@ -2788,7 +2790,7 @@
    "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Pants/DorothyJean/StylishPantsV1/Style3.cccloth",
    "license": "marketplace",
    "exportable": true,
-   "verified": false,
+   "verified": true,
    "notes": "Stylish Pants V1 style 3 (not ripped)"
   },
   {
@@ -2798,7 +2800,7 @@
    "license": "marketplace",
    "exportable": true,
    "verified": false,
-   "notes": "Stylish Pants V1 style 4 (not ripped)"
+   "notes": "Stylish Pants V1 style 4 (not ripped) | 2026-11-27: tan with heavy worn texture; not for parents"
   },
   {
    "id": "clothes/stylish_pants_6",
