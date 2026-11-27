@@ -46,6 +46,14 @@ Copy `<id>.fbx`, `<id>.json`, `<id>.fbm\` and `textures\<id>\`. **Always import 
   - Please keep CCiC's material colour, so the father's shirt doesn't come out light blue like the mother's.
 - **Jayden's mother's braids** are moved in front of her shirt (CC4 has no hair collision). They're 15.5k triangles in
   one hair material. Please check them in motion.
+- **Clothes in motion** (`cloth_check`, 2 bone influences, Stand Talk + Sit Talk), after skin insets on the nurse
+  (scrub top) and both guardians (shirt; the mother's jeans too):
+  - nurse: 5 torso vertices up to 1 cm standing, 3 seated (one 3 cm sample);
+  - Jayden's mother: 2–3 single arm vertices in the sleeves;
+  - Maya's father: 2 single vertices; his sneaker tops touch the jeans hems (most < 0.4 cm, single vertices up to
+    3 cm seated);
+  - physician and family member: a few vertices, all under 0.5 cm except 2–4 scrub/sneaker hem vertices seated.
+  This is the same level we accepted on the heroes.
 - **No web GLBs** for the NPCs yet.
 
 ## 2. Clips (copy them yourself)
