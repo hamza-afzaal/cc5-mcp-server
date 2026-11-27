@@ -1,9 +1,8 @@
 # CXRP-916: Jayden (handoff to the Unity agent)
 
-Jayden is a 15-year-old Black Canadian boy, built end to end through the same pipeline as Harold (CXRP-941). He is
-**not needed for the Nov 30 workshop**: import him after Harold.
+Jayden is a 15-year-old Black Canadian boy (**169.5 cm**), built end to end through the same pipeline as Harold (CXRP-941). He is for the MHC workshop (Nov 30) alongside Harold, Maya and Tyler.
 
-- **Look:** Kevin's base reshaped to teen proportions (shorter, younger face, Head HA Baby 0.5).
+- **Look:** Kevin's base reshaped to teen proportions (169.5 cm, younger face, Head HA Baby 0.5). **Rebuilt 2026-11-27 at the right height:** the first cut was 176 cm (Character Height works backwards); any earlier copy is superseded.
   - Skin: realistic African male skin with light acne. The **head normal map is at 0.2**: the adult skin scan gave a
     15-year-old deep brow and forehead creases (owner-approved, 2026-11-27).
   - Eyes: CC4's Human Anatomy **Male African** eyes (brown).
@@ -38,10 +37,10 @@ Copy `jayden.fbx`, `jayden.json`, `jayden.fbm\` and `textures\jayden\`. **Always
   - Hair normal at half strength.
   - **Skin normal `Strength` 20.** Single Material merged head and body, so CC4 warned that "all normals adopt the
     first strength". The body's normal is 20 too; it's mostly under clothes.
-- **Floor:** heel joint 6.78 cm, ball 2.69 cm.
+- **Floor:** heel joint 6.68 cm, ball 2.75 cm.
 - **Clothes in motion** (`cloth_check`, 2 bone influences, Stand Talk + Sit Talk):
-  - Standing: one arm vertex comes through the hoodie for one sampled frame (3 cm).
-  - Seated: the joggers' waistband comes up to 1.2 cm into the hoodie hem (13 vertices).
+  - Standing: one arm vertex comes through the hoodie for one sampled frame (2.5 cm).
+  - Seated: the joggers' waistband comes up to 1.3 cm into the hoodie hem (11 vertices).
   - Please look in the headset.
 - **Web:** `characters\jayden\blender\web\jayden.glb` (5.3 MB) is for the owner's web upload, not Unity.
 
@@ -62,8 +61,8 @@ It's the same set and fix rounds as Harold and the other five bodies:
 
 `Posture_Sitting` stays retired.
 
-- **Hips:** ×1.107. **Standing clips:** `floor_at_0: true`, no per-clip floor offsets. Planted foot slide is 0.07–2.91 cm/s.
-- **Seated (`seat_contact_cm`):** Sitting_Idle 44.2, SittingAva 44.2, StandToSit / SitToStand 44.3.
+- **Hips:** ×1.049. **Standing clips:** `floor_at_0: true`, no per-clip floor offsets. Planted foot slide is 0.07–2.15 cm/s.
+- **Seated (`seat_contact_cm`):** Sitting_Idle 44.1, SittingAva 44.1, StandToSit / SitToStand 44.2.
 
 ## 3. Face words
 
