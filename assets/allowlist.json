@@ -2655,6 +2655,87 @@
    "exportable": true,
    "verified": false,
    "notes": "Human Anatomy Male Old A eyes. Loaded with CC4's Replace (load_item answers the Replace / Material Only dialog in silent mode, 2026-11-27)."
+  },
+  {
+   "id": "skin/rhs_base_female_african",
+   "type": "skin",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Skin/Skin Base/Realistic Human Skin/Female African.ccSkinGenPreset",
+   "license": "reallusion",
+   "exportable": true,
+   "verified": false,
+   "notes": "Realistic Human Skin, Female African base (preset_refs: 0 missing). NPC nurse (CXRP-870)"
+  },
+  {
+   "id": "clothes/scrub_shirt_f_navy",
+   "type": "clothes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Shirts/BBAlley/Medical_Female/Style_1/Scrub_Shirt_Navy.ccCloth",
+   "license": "standard",
+   "exportable": true,
+   "verified": false,
+   "notes": "Medical Combo; solid navy scrub top (Quest-safe, no print). NPC nurse"
+  },
+  {
+   "id": "clothes/scrub_pants_f_navy",
+   "type": "clothes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Pants/BBAlley/Medical_Female/Style_1/Scrub_Pants_Navy.ccCloth",
+   "license": "standard",
+   "exportable": true,
+   "verified": false,
+   "notes": "Medical Combo; navy scrub pants. NPC nurse"
+  },
+  {
+   "id": "shoes/clinic_sneakers_white_f",
+   "type": "shoes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Shoes/BBAlley/Female_Labcoat/Sneakers_White.ccShoes",
+   "license": "standard",
+   "exportable": true,
+   "verified": false,
+   "notes": "Medical Combo; white clinic sneakers"
+  },
+  {
+   "id": "clothes/scrub_shirt_m_navy",
+   "type": "clothes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Shirts/BBAlley/Medical_Male/Style_1/Scrub_Shirt_Navy.ccCloth",
+   "license": "standard",
+   "exportable": true,
+   "verified": false,
+   "notes": "Medical Combo; solid navy scrub top (male)"
+  },
+  {
+   "id": "clothes/scrub_pants_m_navy",
+   "type": "clothes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Pants/BBAlley/Medical_Male/Style_1/Scrub_Pants_Navy.ccCloth",
+   "license": "standard",
+   "exportable": true,
+   "verified": false,
+   "notes": "Medical Combo; navy scrub pants (male)"
+  },
+  {
+   "id": "shoes/clinic_sneakers_white_m",
+   "type": "shoes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Shoes/BBAlley/Medical_Male/Sneakers_White.ccShoes",
+   "license": "standard",
+   "exportable": true,
+   "verified": false,
+   "notes": "Medical Combo; white clinic sneakers (male)"
+  },
+  {
+   "id": "clothes/labcoat_m_physician_1",
+   "type": "clothes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Coats/BBAlley/Male_Labcoats/Labcoat_Physician_1.ccCloth",
+   "license": "standard",
+   "exportable": true,
+   "verified": false,
+   "notes": "Medical Combo; physician lab coat (male)"
+  },
+  {
+   "id": "clothes/labcoat_f_physician_1",
+   "type": "clothes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Coats/BBAlley/Female_Labcoat/Labcoat_Physician_1.ccCloth",
+   "license": "standard",
+   "exportable": true,
+   "verified": false,
+   "notes": "Medical Combo; physician lab coat (female)"
   }
  ]
 }
