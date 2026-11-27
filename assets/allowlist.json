@@ -2219,7 +2219,7 @@
    "license": "reallusion content, bought 2026-11-26 Black Friday (owner); check_export_license after applying",
    "exportable": true,
    "scene_names": [],
-   "verified": false,
+   "verified": true,
    "notes": "Lite Hair Plus Elder Vol.1"
   },
   {
@@ -2653,7 +2653,7 @@
    "path": "D:/Business/Reallusion/Reallusion Templates/Actor/Eye/Human Anatomy/Male Old A.ccEye",
    "license": "cc4-bundled",
    "exportable": true,
-   "verified": false,
+   "verified": true,
    "notes": "Human Anatomy Male Old A eyes. Loaded with CC4's Replace (load_item answers the Replace / Material Only dialog in silent mode, 2026-11-27)."
   },
   {
@@ -2716,7 +2716,7 @@
    "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Shoes/BBAlley/Medical_Male/Sneakers_White.ccShoes",
    "license": "standard",
    "exportable": true,
-   "verified": false,
+   "verified": true,
    "notes": "Medical Combo; white clinic sneakers (male)"
   },
   {
@@ -2726,7 +2726,7 @@
    "license": "standard",
    "exportable": true,
    "verified": false,
-   "notes": "Medical Combo; physician lab coat (male)"
+   "notes": "Medical Combo; physician lab coat (male) | embroidered hospital name + cross logo: avoid (could read as a real hospital)"
   },
   {
    "id": "clothes/labcoat_f_physician_1",
@@ -2736,6 +2736,114 @@
    "exportable": true,
    "verified": false,
    "notes": "Medical Combo; physician lab coat (female)"
+  },
+  {
+   "id": "clothes/crew_sweater_lq",
+   "type": "clothes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Shirts/ToKoMotion/Knitwear/Sweaters/Bases/Crew Neck Sweater LQ.cccloth",
+   "license": "marketplace",
+   "exportable": true,
+   "verified": false,
+   "notes": "CC Knitwear Vol.1, LQ (VR-friendly). NPC family member | 2026-11-27: on Camila's base the shoulders and chest poke through (like the LQ cardigan on Harold); avoid until fitted"
+  },
+  {
+   "id": "clothes/stylish_pants_2",
+   "type": "clothes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Pants/DorothyJean/StylishPantsV1/Style2.cccloth",
+   "license": "marketplace",
+   "exportable": true,
+   "verified": false,
+   "notes": "Stylish Pants V1 style 2 (not ripped). NPC family member | 2026-11-27: faded/distressed knees (reads worn); not for the family-member NPC"
+  },
+  {
+   "id": "clothes/physician_pants_shirt_m_1",
+   "type": "clothes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Full-body/BBAlley/Male_Labcoats/Pants&Shirt_Physician_1.ccCloth",
+   "license": "standard",
+   "exportable": true,
+   "verified": false,
+   "notes": "Medical Combo; physician shirt + trousers (male). NPC physician | 2026-11-27: a colour preset for Base_Pants&Shirt; loaded alone it adds only the belt"
+  },
+  {
+   "id": "accessory/stethoscope_m",
+   "type": "accessory",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Accessory/Head/BBAlley/Male_Labcoats/Stethescope.ccAcc",
+   "license": "standard",
+   "exportable": true,
+   "verified": true,
+   "notes": "Medical Combo; stethoscope (male lab-coat set)"
+  },
+  {
+   "id": "skin/rhs_base_male_old_clean",
+   "type": "skin",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Skin/Skin Base/Realistic Human Skin/Male Old Clean.ccSkinGenPreset",
+   "license": "reallusion",
+   "exportable": true,
+   "verified": true,
+   "notes": "Realistic Human Skin, Male Old Clean (no heavy wrinkles). NPC physician, 50s"
+  },
+  {
+   "id": "clothes/stylish_pants_3",
+   "type": "clothes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Pants/DorothyJean/StylishPantsV1/Style3.cccloth",
+   "license": "marketplace",
+   "exportable": true,
+   "verified": false,
+   "notes": "Stylish Pants V1 style 3 (not ripped)"
+  },
+  {
+   "id": "clothes/stylish_pants_4",
+   "type": "clothes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Pants/DorothyJean/StylishPantsV1/Style4.cccloth",
+   "license": "marketplace",
+   "exportable": true,
+   "verified": false,
+   "notes": "Stylish Pants V1 style 4 (not ripped)"
+  },
+  {
+   "id": "clothes/stylish_pants_6",
+   "type": "clothes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Pants/DorothyJean/StylishPantsV1/Style6.cccloth",
+   "license": "marketplace",
+   "exportable": true,
+   "verified": false,
+   "notes": "Stylish Pants V1 style 6 (not ripped)"
+  },
+  {
+   "id": "clothes/labcoat_pants_shirt_m_base",
+   "type": "clothes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Full-body/BBAlley/Male_Labcoats/Base_Pants&Shirt.ccCloth",
+   "license": "standard",
+   "exportable": true,
+   "verified": false,
+   "notes": "Medical Combo; the shirt+trousers garment under the male lab coats (the Pants&Shirt_* items are colour presets for it: alone they add only the belt) | untextured template (checker): needs a Pants&Shirt_* preset applied, which opens a CC4 dialog"
+  },
+  {
+   "id": "clothes/labcoat_m_plain_white",
+   "type": "clothes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Coats/BBAlley/Male_Labcoats/Labcoat_Plain_White.ccCloth",
+   "license": "standard",
+   "exportable": true,
+   "verified": false,
+   "notes": "Medical Combo; plain white lab coat (no embroidery; Physician_1 has a hospital name + cross logo) | 2026-11-27: the loose scrub top pokes through it; the coat is cut for Base_Pants&Shirt"
+  },
+  {
+   "id": "clothes/scrub_shirt_m_green",
+   "type": "clothes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Shirts/BBAlley/Medical_Male/Style_1/Scrub_Shirt_Green.ccCloth",
+   "license": "standard",
+   "exportable": true,
+   "verified": true,
+   "notes": "Medical Combo; solid green scrub top (male)"
+  },
+  {
+   "id": "clothes/scrub_pants_m_green",
+   "type": "clothes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Pants/BBAlley/Medical_Male/Style_1/Scrub_Pants_Green.ccCloth",
+   "license": "standard",
+   "exportable": true,
+   "verified": true,
+   "notes": "Medical Combo; green scrub pants (male)"
   }
  ]
 }
