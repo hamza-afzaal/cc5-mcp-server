@@ -42,7 +42,7 @@ The transferred detail is split into three bands (`head_texel.py --detail`):
 reviewed texture fixes (blush reduction, brow colour) would need re-doing on the new layout. That's more than "easy";
 tell us if you want her after the workshop.
 
-## Files (copied once the owner approves)
+## Files (in Unity: 123 model files + 41 clips, eye parts and injury files, all byte-identical)
 
 | Avatar | Model (`deliver_unity.py`) | Also |
 |---|---|---|
