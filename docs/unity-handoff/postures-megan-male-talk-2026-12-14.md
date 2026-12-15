@@ -84,7 +84,7 @@ The two Upright Sad clips that fell back to Worried are now built: `Megan_SitUpr
 - **Manifests:** both updated; Carter is now 64/64, Megan 61/64. Copied with the clips (4 files, 0 left on re-check).
 - **Unity:** drop the Upright Sad → Worried fallback for these two.
 
-## Megan's last three Talk clips (copy pending)
+## Megan's last three Talk clips (copied 2026-12-14)
 
 `Megan_SitAnklesCrossed_Talk.fbx`, `Megan_SitHandsInLap_Talk.fbx` and `Megan_SitKneesTogether_Talk.fbx` are now built,
 so **Megan has all 64 posture clips**; drop the Talk → Talk2 fallback in those three postures.
@@ -96,4 +96,4 @@ so **Megan has all 64 posture clips**; drop the Talk → Talk2 fallback in those
 - **Fit:** strength 0.8 / 0.6 / 0.8; arms 1.8 cm or less into the body, 0 s over 2.5 cm.
 - **Checks:** loop QC (seam 0, pop ≤ 1.64 cm, feet ≤ 0.09 cm, reach OK) and the clothing check pass; renders show
   her gesturing in front of her, clear of her body and legs.
-- **Manifest:** each clip's `source` is `beat_talk/BEAT_talk_d`; 64/64 accepted.
+- **Manifest:** each clip's `source` is `beat_talk/BEAT_talk_d`; 64/64 accepted. Copied with the clips (4 files, 0 left on re-check).
