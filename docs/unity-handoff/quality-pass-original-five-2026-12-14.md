@@ -148,7 +148,39 @@ instead of `sad_stand`, under the same clip names.
 - **Still missing:** Carter's Upright Sad (her arms stay > 2.5 cm in for 1.1 s); fall back to her Worried there.
 - **Checks:** loop QC and the clothing check pass on all 12.
 
-### Still to come
+### Megan's seated postures: delivered
 
-Megan's 8 seated postures (64 clips) are being rebuilt. Her fuller build pushed the resting arms into her sides, so an
-arm-fitting pass is added. A separate delivery follows.
+Copied 2026-12-14 with the men's new male-speaker Talk2–4: see
+[postures-megan-male-talk-2026-12-14.md](postures-megan-male-talk-2026-12-14.md).
+
+## Fix round after Unity's headset check (2026-12-14, evening): copied
+
+Unity's answer on 4096 is noted: **skins stay at 2048** with the tiling pore detail.
+
+**Copied to Unity 2026-12-14** (owner's go-ahead): 5 files, byte-identical; a re-run of the dry run shows 0 left.
+
+### Kevin and Carter: Cavity crack and stray marks
+
+- **Cause:** both avatars still had an old, pre-re-pack `Ga_Skin_Body_ao.png` from an earlier export under
+  `textures\<id>\<id>\CC_Game_Body\Ga_Skin_Body\`. The live maps sit under `...\CC_Game_Tongue\Ga_Skin_Body\`. The
+  Cavity bake read the stale AO, so the old layout's ears, mouth and a body-island edge were drawn onto the re-packed
+  head: the mouth-to-chin crack, and the ear and brow marks on the side of the head. The Roughness map reads the same
+  AO, at a lower weight.
+- **Fix:** the texture lookup now prefers the live folder (the one holding the HDRP mask map). Cavity and Roughness
+  are re-baked for both. Transmission comes out byte-identical. No other avatar had the stale copy.
+- **Files:** `Ga_Skin_Body_Cavity.png` and `Ga_Skin_Body_Roughness.png` in `Kevin\textures\kevin\kevin\CC_Game_Tongue\Ga_Skin_Body\`
+  and `CarterV2\textures\carter\carter\CC_Game_Tongue\Ga_Skin_Body\`.
+- **Unity:** reimport only; same names, same slots. The stale `...\CC_Game_Body\Ga_Skin_Body\Ga_Skin_Body_ao.png` may
+  also exist in Unity for these two; it is unused and can stay or go.
+
+### Megan: rosy cheeks
+
+- **Cause:** the head re-pack rebuilds the face from CC4's original texture, so October's half-blush edit (CXRP-550,
+  applied before the re-pack) no longer reached the face. Her full Blush Round was back.
+- **Fix:** the blush reduction is re-applied after the re-pack. It covers the whole blush patch, takes 80% of the cheek
+  redness out, and measures it against her forehead skin. Only the red chroma changes; shading and pore detail stay.
+- **File:** `Megan\megan.fbm\Ga_Skin_Body_Diffuse.png`.
+- **Unity:** reimport only.
+
+Mesh, materials, bones and blendshapes are untouched for all three. Megan's, Kevin's and Carter's web sim avatars are
+rebuilt to match.
