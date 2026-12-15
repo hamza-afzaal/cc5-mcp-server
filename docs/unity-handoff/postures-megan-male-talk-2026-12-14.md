@@ -8,7 +8,7 @@ come"). Same file names, same folders, same manifest format as the earlier postu
 
 | Avatar | Unity folder | Files | What |
 |---|---|---|---|
-| Megan | `Avatars\Megan\Animations\Postures\` | 61 new | 60 posture clips + `postures_manifest.json` (305 MB) |
+| Megan | `Avatars\Megan\Animations\Postures\` | 61 new | 60 posture clips + `postures_manifest.json` (305 MB); now 64, see the last two sections |
 | Kevin | `Avatars\Kevin\Animations\Postures\` | 24 replaced | Talk2–4 in every posture + manifest |
 | Bald man | `Avatars\BaldGuy\Animations\Postures\` | 24 replaced | Talk2–4 in every posture + manifest |
 | Harold | `Avatars\Harold\Animations\Postures\` | 25 replaced | Talk2–4 in every posture + manifest |
@@ -84,5 +84,16 @@ The two Upright Sad clips that fell back to Worried are now built: `Megan_SitUpr
 - **Manifests:** both updated; Carter is now 64/64, Megan 61/64. Copied with the clips (4 files, 0 left on re-check).
 - **Unity:** drop the Upright Sad → Worried fallback for these two.
 
-Megan's Talk in AnklesCrossed, HandsInLap and KneesTogether stays out: at lower strength her own talk arms sink further
-(4–8 cm), so keep the Talk2 fallback there.
+## Megan's last three Talk clips (copy pending)
+
+`Megan_SitAnklesCrossed_Talk.fbx`, `Megan_SitHandsInLap_Talk.fbx` and `Megan_SitKneesTogether_Talk.fbx` are now built,
+so **Megan has all 64 posture clips**; drop the Talk → Talk2 fallback in those three postures.
+- **Why they failed before:** her own standing-talk loop keeps the arms close to the body, so in these closed postures
+  the arms sank into her at every strength (3–8 cm).
+- **Source now:** a calm 20 s stretch of the same female BEAT speaker as her Talk2–4 (Catherine, conversation 2 at
+  500 s: about the speaker's median arm energy, low peaks), cut as `BEAT_talk_d`. It differs from Talk2–4, so the four
+  talk clips still vary. Her other five postures keep their Talk from her own standing talk.
+- **Fit:** strength 0.8 / 0.6 / 0.8; arms 1.8 cm or less into the body, 0 s over 2.5 cm.
+- **Checks:** loop QC (seam 0, pop ≤ 1.64 cm, feet ≤ 0.09 cm, reach OK) and the clothing check pass; renders show
+  her gesturing in front of her, clear of her body and legs.
+- **Manifest:** each clip's `source` is `beat_talk/BEAT_talk_d`; 64/64 accepted.
