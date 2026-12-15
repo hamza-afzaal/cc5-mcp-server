@@ -106,3 +106,49 @@ the new skin.
 - Sizes are unchanged: 10.1–12.5 MB KTX2.
 - Clips and face shapes are as before.
 - Megan isn't in the web sim set.
+
+## Copied to Unity (2026-12-14, owner's go-ahead)
+
+All files are byte-identical; re-running each dry run shows 0 files left.
+
+| What | Files | Where |
+|---|---|---|
+| Models (this pass), 5 avatars | 61 | `<Folder>\` (FBX, `.fbm`, `textures\`); blendshape order checked unchanged |
+| Eye parts | 59 | `<Folder>\EyeParts\` |
+| Megan's loops | 7 | `Megan\Animations\Loops\` |
+| Sad gap-fill + manifests | 12 + 5 | `<Folder>\Animations\Postures\` |
+
+### Bald man: neck fix (in the model above)
+
+- **Problem:** dark, sharp shards on the front of his neck and under the chin. His high closed collar made the S4
+  "hide skin under clothes" step push visible neck skin 3 cm in, which folded the triangles.
+- **Fix:** skin above 152 cm now keeps its place. Sharp neck folds went from 217 to 47 (Kevin has 57).
+- **Checks:** same mesh counts and blendshapes. All 69 of his clips pass the clothing check, and no skin comes through
+  the collar.
+- **Unity:** this is a reimport only; nothing else to do.
+
+### Megan: the four missing seated loops
+
+`Megan_SitIdle`, `Megan_SitListen`, `Megan_SitGuarded` and `Megan_SitAngry` (15.3–22.5 s), the same set as every other
+patient.
+- **Loops folder:** `Animations\Loops\` also has her `StandIdle`, `StandTalk` and `SitTalk`. They are byte-identical to
+  the ones already in `Animations\`.
+- **Checks:** loop QC passes: seam 0, hips within 0.24 cm, feet within 0.09 cm, reach up to 43 cm.
+- **Source:** her delivered StandIdle is a 5.7 s loop, so the seated loops are built from a new 15.3 s idle. Her
+  standing pair in Unity is unchanged.
+- **Unity:** wire the four into her state machine as on Kevin.
+
+### Seated postures: 12 Sad clips filled
+
+These clips were missing from the 2026-12-14 postures delivery. They are built from the slumped `AD_emotion_depressed`
+instead of `sad_stand`, under the same clip names.
+- **Avatars:** Kevin, the bald man and Tyler get Upright and SitBack; Carter gets SitBack and KneesTogether; Harold gets
+  Upright, KneesWide, Slouch and AnklesCrossed.
+- **Manifests:** `postures_manifest.json` is updated; each clip's `source` field says where it comes from.
+- **Still missing:** Carter's Upright Sad (her arms stay > 2.5 cm in for 1.1 s); fall back to her Worried there.
+- **Checks:** loop QC and the clothing check pass on all 12.
+
+### Still to come
+
+Megan's 8 seated postures (64 clips) are being rebuilt. Her fuller build pushed the resting arms into her sides, so an
+arm-fitting pass is added. A separate delivery follows.
