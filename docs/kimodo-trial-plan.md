@@ -1,0 +1,35 @@
+# Kimodo trial: new animations from text (prepared 2026-12-23, not installed)
+
+[Kimodo](https://github.com/nv-tlabs/kimodo) makes 3D body motion from a sentence. Goal: fill the gaps in our animation set without buying packs.
+It runs on this laptop (RTX 5090, 24 GB): about 17 GB of GPU memory, or under 3 GB with the text part on the CPU.
+
+## What the owner does
+
+1. Open the [Llama 3 8B page](https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct) signed in to Hugging Face. If it doesn't say access is granted,
+   request it. Meta reviews requests by hand, so it isn't instant. WSL already has a Hugging Face login saved.
+2. OK the download: Kimodo 1.1 GB + Llama 3 about 16 GB + PyTorch and packages (a few GB more), into `~/kimodo` and the Hugging Face cache in WSL.
+
+Then Claude runs `blender-pipeline/tools/kimodo_setup.sh`.
+
+## Is it any good for us? (decide after the first test)
+
+- **Seated:** the published notes don't mention seated motion. We pin the hips and feet with keyframes from our own SitIdle.
+- **Length:** 10 seconds per sentence at most. Loops need joining; we have tools for that.
+- **Fingers and face:** not expected to be usable. Our hand fix and face layer cover them.
+- **Skeleton:** exports BVH; needs a retarget to our rig in Blender (new work).
+- **Licence:** use the SOMA models (NVIDIA Open Model licence). Never the SMPL-X one: research only.
+
+Pass = 3 of the first 6 look natural on Megan and Kevin after retargeting. Otherwise stop.
+
+## First clips to try
+
+What our set lacks today, by group. Each starts "A person sitting on a chair ..."
+
+| Gap | Motion |
+|---|---|
+| Pain | holds their stomach and leans forward · rubs their lower back · rubs their temple with one hand |
+| Unwell | is short of breath, with a hand on the chest · slumps, tired, and slowly straightens up |
+| Reactions | shakes their head slowly, no · shrugs with both hands open · leans back, surprised |
+| Thinking | looks up and touches their chin, thinking |
+| Showing | points to their own knee · holds up fingers, counting a list |
+| Restless | bounces one leg nervously · checks the clock and shifts in the seat |

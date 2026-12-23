@@ -16,6 +16,43 @@ Move these to the inventory once installed and checked.
 - Stylish Pants V1 – 6 Pack ($14 [$7]): women's trousers. **Use only styles 2, 3, 4 and 6**; styles 1 and 5 are ripped (see Quest notes).
 - Maybe: Injury & Rescue, Lite Hair Afro Vol. 1 (owner's call; if not bought, they stay below).
 
+## Year-end 2026 order (proposed 2026-12-18, sale ends Dec 31 UTC)
+
+**Replaced 2026-12-23 by the shorter [ready-to-buy list](ready-to-buy-2026-12.md) ($146.50 or $221). The full-roster version below is kept for reference.**
+
+**Rule from now on:** cost every purchase against the whole planned roster (CXRP-805) and prefer the complete line or bundle when the roster will use it. (We would have saved on the Lite Hair Kit at Black Friday: $149 for all 8 packs. Instead we bought Elder Vol. 1 alone, so completing the line now costs $177.)
+
+**Correction:** Hair Builder is a paid pack, not part of our CC4. We only have CC4's 4 sample Smart Hair styles; Carter's bun is one of them. It isn't hand-grooming either: it's modular hair elements (bangs, braids, buns, tails) that you combine.
+
+| Pack | Price now | Who it's for |
+|---|---|---|
+| [Character Design Advanced Kit](https://www.reallusion.com/contentstore/pack/character-creator/3d-character/character-design-advanced-kit-26452) (Beard & Brows Builder, Hair Builder 3 – Edgy, Wrinkle Essentials) | $199.00 | beards and stubble (Gurdeep, Doug, the Elder, Tyler); edgy cuts and undercuts (Elliot, Remi, Kiran); expression wrinkles for the older avatars |
+| Lite Hair Male Vol. 2, Male Vol. 3, Female Vol. 2, Female Vol. 4, Afro Vol. 2 (the kit packs we don't own) | 5 × $35.40 = $177.00 | Anne, Dana, Lena, Doug, Kiran, outfit variants (873) |
+| Lite Hair Afro Vol. 1 | $35.40 | Remi, Gloria |
+| Casual 20 (12 tops, 8 bottoms, men's and women's, morphs for tucks and necklines, stripe/plaid materials) | $195.00 | the outfit-variant base for every avatar (873); Anne's striped top, Elliot's flannel and chinos, Gurdeep's collared shirt |
+| Padded Vest / Colored Puffer Vest / V Neck Cable Knit Vest | 3 × $9.75 = $29.25 | Anne / Lena / Gurdeep |
+| Camila Maternity + Modern Islamic Dresses | $19.50 | Amira |
+| Susan Casual Pants & Top | $9.75 | Gloria, Anne |
+| Hoodies & Joggers – F | $12.25 | Lena, Remi, Maya |
+| Paramedics Teams | $24.50 | NPC crew (870) |
+| Props Collection – HD Glasses | $12.00 | Gloria, Wei |
+
+**Core total: $713.65.** Everything here states CC 4.70 or older as its minimum.
+
+Optional:
+- Injury & Rescue motions (list $149; the page shows no sale price) for CXRP-935.
+- Workwear 12 ($117) for Doug's work polo and pants, plus uniforms.
+- Hair Builder vol. 1 ($89.40), only if the Advanced Kit's elements aren't enough.
+
+Check after install: the triangle counts and material counts of Casual 20's "smart clothes" for Quest.
+
+Skipped:
+- Daily Life and Social Mega Bundles: motion packs.
+- Smart Casual Mega Bundles: suits and jackets; Casual 20 covers more of our looks.
+- Sit and Talk Combo: our pipeline makes its own seated talk loops.
+
+Build ourselves in Blender (small rigid props; none found in the store): earrings and studs, piercings, wedding band, kara, hearing aid.
+
 ## Wanted: buy when on sale and the avatar is next
 
 | Pack | Store | List [BF 2026] | For | Needed by |
