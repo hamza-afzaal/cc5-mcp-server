@@ -7,7 +7,10 @@ It runs on this laptop (RTX 5090, 24 GB): about 17 GB of GPU memory, or under 3 
 
 1. Open the [Llama 3 8B page](https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct) signed in to Hugging Face. If it doesn't say access is granted,
    request it. Meta reviews requests by hand, so it isn't instant. WSL already has a Hugging Face login saved.
-2. OK the download: Kimodo 1.1 GB + Llama 3 about 16 GB + PyTorch and packages (a few GB more), into `~/kimodo` and the Hugging Face cache in WSL.
+2. OK the download: Kimodo 1.1 GB + Llama 3 about 16 GB + smaller packages. PyTorch is already cached from the vLLM environment.
+
+**Where it goes:** one WSL folder, `~/craftxr-ai` (`\\wsl.localhost\Ubuntu\home\hamza\craftxr-ai` in Explorer), with the program in `kimodo/` and the models in
+`models/`. Motions are saved to `characters\_testbench\kimodo`. `~/vllm` stays untouched: Kimodo pins transformers 5.1.0, which vLLM 0.23 refuses.
 
 Then Claude runs `blender-pipeline/tools/kimodo_setup.sh`.
 
