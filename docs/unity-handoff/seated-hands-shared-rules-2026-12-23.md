@@ -117,3 +117,20 @@ from crossed legs (good from 3.15 s); `Talk4` and `Sad` flick the hands in the l
 
 **Clips:** the cut transitions and the smoothed `Talk4` / `Sad` ends are now written into the web packs (`tools/glb_clip_edit.py`). Old `SitTalk` (worst overlaps of all clips, jerky) is replaced there by a
 26 s talk made with Kimodo, plus two more, `SitTalk2` and `SitTalk3`. Each starts and ends on the resting hands of SitUpright. Unity still has the old ones; FBX versions exist and are not delivered.
+
+## Update, afternoon of 2026-12-24: the owner's first review (nothing copied to Unity yet)
+
+The owner judged 70 clips on Megan. Three faults, fixed on the review page and waiting for a second look; wait for that before building them in.
+
+12. **Arms held crossed have their own settings** (`foldArms`, replaces rule 7 for them). Clearing every overlap pulled the arms apart until it was no cross any more.
+    Held crossed = the wrists are swapped by more than 2 cm along the line between the elbows, and move slower than 6 cm/s against each other; blended in over 0.6 s.
+    Then a wrist moves at most 1.5 cm, sleeves and arms may press in 2 cm, each palm turns about its own forearm (at most 100 degrees) toward the arm it holds, and the fingers
+    curl round it (30, 34, 18 degrees on top of the relaxed hand). Keeping the hands apart (`separate`) is off meanwhile. The condition matters: without it, hands that are only
+    near each other in a talking clip were pushed into the thighs and belly.
+13. **Fingers live** (`live`). Clips made without fingers (all Kimodo clips, all idles) get slow play of about 8 degrees, each finger on its own waves; the hand opens up to 20 degrees
+    as it sweeps and closes up to 12 as it stops, little finger first. On a resting hand fingers only lift. Off when the clip has its own finger motion (over 14 degrees/s) and
+    while arms are held crossed. Take that speed from the difference of the quaternions, not from an acos of their dot product: compressed rotations are not exactly unit length,
+    so a still hand reads as moving.
+
+**Clip fault, trembling fingers:** `*_Talk`, `_Talk2` to `_Talk4` and `StandTalk` have recorded fingers that shake up to 30 times more than a clean clip. Smoothed with a Gaussian
+(fingers 0.13 s, hand and forearm 0.06 s, run round the loop's end). Web packs are prepared, not swapped in; the FBX clips Unity uses still need the same step on the art side.
