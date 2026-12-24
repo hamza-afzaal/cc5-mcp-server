@@ -71,3 +71,21 @@ Left: npc-family-01's thick coat (15 clips, up to 1.66 cm, looks fine by eye); H
 **LegsCrossed** stays off until the owner has looked at it again.
 
 **npc-family-01 has a new build, not copied to Unity:** the S4 step deleted trouser faces under her open coat. Fixed with `open_outer` and `skin_inset` in her params.
+
+## Update, night of 2026-12-23: arms, crossed legs, folded arms, no shake
+
+Found with the new exact check (real clothed mesh, every moment; `blender-pipeline/tools/motion_review/README.md`). All in the web version;
+**nothing copied to Unity yet**. The method for each is in `seated_hands.js` under the function name given.
+
+1. **Arms stay out of the body, seated and standing** (`refreshTorso`, `bestSwing`, `bestSlide`). The clothed torso is scanned live into a
+   14 x 28 grid. An elbow whose upper arm or forearm would sit in it swings about the shoulder-hand line, so the hand stays put. If the arm is too
+   straight for that, the hand slides up to 6 cm out and 12 cm back.
+2. **Crossed legs lie on each other** (`uncrossLegs`). Thigh, shin and shoe have a measured thickness; the upper (or front) leg's ankle moves up to
+   14 cm and its knee swings, by the smallest change that clears. The foot keeps its direction.
+3. **Folded arms are solved together** (`foldArms`). Clearing one contact at a time made the next one worse, so both wrists and both elbows are solved
+   as one small problem, 10 times a second, eased. This replaces the earlier hand-off-forearm rule.
+4. **Hands also stay out of the shins**, not only the thighs (`pushOut`).
+5. **No sudden starts or stops.** The rest blend is now a critically damped spring (`spring`); the old straight ramp could turn round at full speed in one
+   frame when a gesture skimmed the leg, which showed as a twitch. Every push is eased twice (`glide`). Unity has the same ramp, so it should have the same twitch.
+
+LegsCrossed: the legs are fixed by rule 2, so the reason to keep it off is now only the owner's decision.

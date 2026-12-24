@@ -57,4 +57,24 @@ What we learned about prompts:
 - `--text-weight` 3 to 3.5 instead of 2 gives clearly bigger motion.
 - Make 3 to 4 takes and drop the still ones with the scores in `summary.json`.
 
-Open: put a standing upper body on our seated lower body (shrug, explaining), cuffs and hands through our clean-up, loops. Files: `characters/_testbench/kimodo/` (`picks/`, `<id>_picks.glb`).
+Next step was a standing upper body on our seated lower body: done, see below. Files: `characters/_testbench/kimodo/` (`picks/`, `<id>_picks.glb`).
+
+## Seated talking: the way that works (2026-12-23, night)
+
+Kimodo is a general human motion model (700 h of mocap; NVIDIA lists locomotion, gestures, everyday activities, combat, dancing), not robots only.
+Its documentation lists no seated conversation. It can be pinned to a seated pose (`kimodo_batch.py --seat "<prompt>"`), and then the hips stay at chair
+height, but the arms go quiet. Same 8 requests, 7 s each, 5 ways of pinning:
+
+| | Hand travel, talking and listening prompts |
+|---|---|
+| Seated, however pinned | 0.1 to 0.5 m |
+| Standing | 1.6 to 3.1 m |
+
+So: **let it gesture standing, and put that upper body on our own seated pose.** `blender-pipeline/tools/kimodo_seated.py <id> <out.glb> <motions.bvh>`
+does it in about 30 s for 8 motions, with the tool our BEAT talk clips already use; every clip starts and ends on the resting hands. On Megan with the live
+fix: worst contact 1.4 to 3.1 cm (raw seated Kimodo motions: up to 12.4), as smooth as the source. Drafts, not yet judged by the owner.
+
+Other models checked (licences read on their pages): Seamless Interaction, Audio2Photoreal and GENMO are non-commercial; Audio2Gesture is reported discontinued;
+EMAGE and GestureLSM show no seated evidence and depend on SMPL-X/SMPL body files with their own licence. If the drafts aren't good enough: film ourselves seated
+and run NVIDIA GEM-X (card says commercial use is fine; seated quality untested), or buy a seated mocap pack (XM3 Sitting Talking #01, 20 clips with fingers,
+41.65 CAD on Fab; read its licence first).
