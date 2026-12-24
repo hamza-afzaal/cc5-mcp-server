@@ -104,3 +104,6 @@ Unity: please check whether its gaze has the same limit.
 
 **Clip faults (to be fixed in the clips by the art side, not in Unity):** `StandToSit` ends by crossing the legs (good until 2.6 s) and `SitToStand` starts
 from crossed legs (good from 3.15 s); `Talk4` and `Sad` flick the hands in the last second before the loop point.
+
+10. **Blending a hand to its resting pose** (`turnHand`): blend the forearm twist as an angle through neutral, not with a plain slerp. A slerp can take the short way
+    round through 180 degrees, which no wrist can reach (165 to 173 degrees on Megan and Carter in `SitAngry` / `SitTalk`). Unity's blend may do the same; please check.
