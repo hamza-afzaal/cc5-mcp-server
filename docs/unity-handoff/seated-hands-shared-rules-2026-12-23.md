@@ -97,3 +97,10 @@ LegsCrossed: the legs are fixed by rule 2, so the reason to keep it off is now o
 **Gaze (web `lib/avatars/gaze.ts`, to change before the posture packs go into the web app):** the head could lift only 20 degrees from the chest. Seated chests lean forward, so the
 head stayed 13 to 20 degrees low and the eyes rolled up, white showing under the iris. `HEAD_PITCH_UP = 42` degrees fixes it (down stays 20); see `gaze.js` in `motion_review`.
 Unity: please check whether its gaze has the same limit.
+
+8. **The elbow is a hinge.** After placing the elbow, roll the upper arm so the forearm folds the way it did in the clip (`twoBone`). Without it the
+   two-bone IK bent elbows up to 34 degrees sideways. Unity's hand IK probably needs the same; please check.
+9. **Sitting down / getting up:** no resting pose there, but hands, forearms and fingers still stay out of the thighs once these are bent.
+
+**Clip faults (to be fixed in the clips by the art side, not in Unity):** `StandToSit` ends by crossing the legs (good until 2.6 s) and `SitToStand` starts
+from crossed legs (good from 3.15 s); `Talk4` and `Sad` flick the hands in the last second before the loop point.
