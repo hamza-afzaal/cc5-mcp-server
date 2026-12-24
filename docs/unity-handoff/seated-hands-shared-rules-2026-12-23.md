@@ -47,3 +47,27 @@ same events the same way. Differences to agree on:
 - The old `SitTalk` (crossed leg) puts Megan's hand 6 cm into the knee. Use the posture packs' Talk clips instead.
 - npc-family-01: skin shows through the sweater at the belly when seated (art fix, ours).
 - Is the 573-file delivery (`postures-part2-rest-hands-2026-12-18.md`) still wanted? The existing clips are enough with these rules, so our advice is to skip it.
+
+## Update, evening of 2026-12-23 (CXRP-1374)
+
+Three rules were added to the web version (`blender-pipeline/tools/motion_review/seated_hands.js`). Unity needs them too:
+
+1. **Fingers are kept out of either leg for any hand near a leg**, not only for a hand resting on its own thigh. In crossed-leg clips the other hand lies on the raised knee; its own-thigh rest weight is 0, so nothing touched its fingers.
+2. **Knuckles count too.** Index base, little-finger base and thumb joint are pushed out of the legs with 13 mm clearance, after the palm and wrist.
+3. **Hands stay apart.** Each hand is four lines, wrist to fingertips. If two lines come closer than 34 mm, both hands give way half each, pulled toward their own side; up to 6 small passes a frame, eased over 0.06 s. This runs after the rest pose and before the legs push out.
+
+Measured on all 14 avatars, every seated clip (704), 2 samples a second:
+
+| | As animated | With the rules |
+|---|---|---|
+| Hand more than 1 cm inside a leg, LegsCrossed (82 clips) | 37 | 4 (worst 1.19 cm) |
+| Same, all other clips (622) | 376 | 23 (worst 1.73 cm) |
+| Hands touching or passing through each other for over 10% of the clip | 424 | 22 |
+
+Hands-touching means bone lines closer than 2.5 cm. Cost: about 0.2 ms a frame.
+
+Left: npc-family-01's thick coat (15 clips, up to 1.66 cm, looks fine by eye); Harold's hands still lie on top of each other in LegsCrossed_Talk3.
+
+**LegsCrossed** stays off until the owner has looked at it again.
+
+**npc-family-01 has a new build, not copied to Unity:** the S4 step deleted trouser faces under her open coat. Fixed with `open_outer` and `skin_inset` in her params.

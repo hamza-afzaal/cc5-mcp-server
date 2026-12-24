@@ -36,3 +36,10 @@ What our set lacks today, by group. Each starts "A person sitting on a chair ...
 | Thinking | looks up and touches their chin, thinking |
 | Showing | points to their own knee · holds up fingers, counting a list |
 | Restless | bounces one leg nervously · checks the clock and shifts in the seat |
+
+## State, evening of 2026-12-23
+
+- Installed in `~/craftxr-ai` (6 GB, plus the 1.1 GB motion model). `~/vllm` untouched. Start with `. ~/craftxr-ai/env.sh`.
+- **Waiting for Meta:** the text model needs access to Llama **3** 8B Instruct (requested by the owner). The account has 3.1 and 3.3, but Kimodo was trained on Llama 3's text embeddings, so another version can't stand in.
+- **Speed, motion model on the RTX 5090 laptop GPU (99% busy):** about 3.3 s for an 8 s motion at full precision, 1.7 s with `--fast`; joints differ by at most 0.26 cm. Batching doesn't help. Quantizing isn't needed: motion model 1.2 GB + text model about 16 GB should fit in 24 GB (to confirm once it's in).
+- `tools/kimodo_batch.py` makes many motions, `tools/motion_preview.py` puts them on our avatars. Checked with Kimodo's own samples: bone directions match within about 0.02.
