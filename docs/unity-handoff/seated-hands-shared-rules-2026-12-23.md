@@ -89,3 +89,11 @@ Found with the new exact check (real clothed mesh, every moment; `blender-pipeli
    frame when a gesture skimmed the leg, which showed as a twitch. Every push is eased twice (`glide`). Unity has the same ramp, so it should have the same twitch.
 
 LegsCrossed: the legs are fixed by rule 2, so the reason to keep it off is now only the owner's decision.
+
+6. **No finger bends backwards** (`straighten`). Recorded gestures bend them up to 50 degrees past straight (little finger 38 degrees in `SitHandsInLap_Talk4`; found by the
+   owner). Knuckles stop at 14 degrees back, the other joints at 4, eased. The clips themselves still have it, so Unity shows it too.
+7. **Folded arms:** each hand lies along its own forearm (at most 18 degrees of bend), and moving a wrist outward costs more, so the forearms stay overlapped.
+
+**Gaze (web `lib/avatars/gaze.ts`, to change before the posture packs go into the web app):** the head could lift only 20 degrees from the chest. Seated chests lean forward, so the
+head stayed 13 to 20 degrees low and the eyes rolled up, white showing under the iris. `HEAD_PITCH_UP = 42` degrees fixes it (down stays 20); see `gaze.js` in `motion_review`.
+Unity: please check whether its gaze has the same limit.
