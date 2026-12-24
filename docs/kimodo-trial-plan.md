@@ -43,3 +43,18 @@ What our set lacks today, by group. Each starts "A person sitting on a chair ...
 - **Waiting for Meta:** the text model needs access to Llama **3** 8B Instruct (requested by the owner). The account has 3.1 and 3.3, but Kimodo was trained on Llama 3's text embeddings, so another version can't stand in.
 - **Speed, motion model on the RTX 5090 laptop GPU (99% busy):** about 3.3 s for an 8 s motion at full precision, 1.7 s with `--fast`; joints differ by at most 0.26 cm. Batching doesn't help. Quantizing isn't needed: motion model 1.2 GB + text model about 16 GB should fit in 24 GB (to confirm once it's in).
 - `tools/kimodo_batch.py` makes many motions, `tools/motion_preview.py` puts them on our avatars. Checked with Kimodo's own samples: bone directions match within about 0.02.
+
+## Results, rounds 1 to 3 (2026-12-23, evening)
+
+Meta approved Llama 3 the same evening. Everything runs on the GPU: 16.8 of 24 GB, 1.6 to 1.7 s per motion with `--fast`. Loading takes about 20 s once downloaded. The "MISSING lora" warnings at load are harmless: layer 5 of the loaded model was compared with both adapter files and matches.
+
+**Pass rule (3 of the first 6 natural):** 2 of 6 in round 1 (stomach pain, thinking), so not passed as written. With reworded prompts and automatic scoring, 11 of 92 motions were worth keeping, covering 7 kinds: thinking, stomach pain, anxious hands, unwell with a hand to the face, shrug, explaining, chest pain. Judged from still frames, not yet by the owner or in motion.
+
+What we learned about prompts:
+
+- Say **"A person sitting on a chair ..."**. "A seated person" sits on the floor.
+- Standing gestures follow the prompt much better than seated ones; big actions better than small ones. Nods, head shakes and seated shrugs mostly fail.
+- `--text-weight` 3 to 3.5 instead of 2 gives clearly bigger motion.
+- Make 3 to 4 takes and drop the still ones with the scores in `summary.json`.
+
+Open: put a standing upper body on our seated lower body (shrug, explaining), cuffs and hands through our clean-up, loops. Files: `characters/_testbench/kimodo/` (`picks/`, `<id>_picks.glb`).
