@@ -107,3 +107,13 @@ from crossed legs (good from 3.15 s); `Talk4` and `Sad` flick the hands in the l
 
 10. **Blending a hand to its resting pose** (`turnHand`): blend the forearm twist as an angle through neutral, not with a plain slerp. A slerp can take the short way
     round through 180 degrees, which no wrist can reach (165 to 173 degrees on Megan and Carter in `SitAngry` / `SitTalk`). Unity's blend may do the same; please check.
+
+## Update, 2026-12-24: wrist limits, new talking clips (nothing copied to Unity yet)
+
+11. **Wrist and forearm stay in the human range** (`withinWrist`, applied last, in `place` and also on hands the fix otherwise leaves alone). Split the hand's
+    rotation against its forearm into twist, bend and sideways tilt; ease each into its range over the last 10 degrees: twist +-92, bend -72 (back) to 80 (palm side),
+    sideways -27 (thumb side) to 37. Rebuild it with a rotation that has **no twist of its own** (`bendOnly`); the shortest rotation adds twist and the limits leak by up to 12 degrees.
+    If that turned the hand back, push palm, knuckles and fingertips out of the legs again. The recordings themselves break these limits, so Unity shows it too.
+
+**Clips:** the cut transitions and the smoothed `Talk4` / `Sad` ends are now written into the web packs (`tools/glb_clip_edit.py`). Old `SitTalk` (worst overlaps of all clips, jerky) is replaced there by a
+26 s talk made with Kimodo, plus two more, `SitTalk2` and `SitTalk3`. Each starts and ends on the resting hands of SitUpright. Unity still has the old ones; FBX versions exist and are not delivered.
