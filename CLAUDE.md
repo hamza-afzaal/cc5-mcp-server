@@ -15,7 +15,7 @@ Claude ⇄ stdio ⇄ src/ (Node/TS MCP server) ⇄ HTTP 127.0.0.1:5101 ⇄ cc4-p
 ## Hard rule: nothing goes on the C drive (owner, 2026-12-24)
 
 - **Never create, copy or save anything on `C:`**: no folders, renders, reports, caches, temp files or downloads. That includes the C root, the user profile, `%TEMP%`, `/tmp` and Program Files.
-- Everything we store goes under **`D:\Business\Code\art`**. Any other place needs the owner's yes first, for that place. Agreed so far: `~/craftxr-ai` in WSL (AI models and their libraries), and the CC4 plugin link in Program Files (a link, no files).
+- Everything we store goes under **`D:\Business\Code\art`**. Any other place needs the owner's yes first, for that place. Owner: "C is windows and software install only, D is where all my work lives". **The Linux (WSL) disk is physically on C**, so no data there either: AI models and datasets go in `D:\Business\Code\art\ai-models` (`/mnt/d/...` from Linux). Only installed software stays on C: the Python environments and code in `~/craftxr-ai`, and the CC4 plugin link in Program Files.
 - Scratch files go in `D:\Business\Code\art\characters\_testbench\`, never in a system temp folder. Point `TEMP`/`TMP` at `characters\_testbench\blender-tmp` for Blender.
 - **Always give full `D:/...` output paths.** Blender resolves a relative `render.filepath` from the drive root: that is how `C:\characters` and `C:\_testbench` appeared. Wrap every output path in `os.path.abspath`.
 - After running a new or changed script that writes files, check that nothing new appeared in `C:\`. If it did, tell the owner straight away; the owner decides about deleting.
