@@ -12,6 +12,14 @@ Claude ⇄ stdio ⇄ src/ (Node/TS MCP server) ⇄ HTTP 127.0.0.1:5101 ⇄ cc4-p
 
 **Design docs:** [pipeline design v0.3](docs/craftxr-character-pipeline-design.md) · [color & realism spec](docs/craftxr-character-color-realism-spec.md) · [kickoff v2](docs/cc4-bridge-kickoff-v2.md) · [Phase 0 plan + decisions](docs/phase0-plan.md) · [spike results](docs/spikes.md) · [Phase 3 report](docs/phase3-report.md) · [CC4 RLPy reference](docs/rlpy-api-reference.md) · [facial inventory](docs/facial-inventory.json)
 
+## Hard rule: nothing goes on the C drive (owner, 2026-12-24)
+
+- **Never create, copy or save anything on `C:`**: no folders, renders, reports, caches, temp files or downloads. That includes the C root, the user profile, `%TEMP%`, `/tmp` and Program Files.
+- Everything we store goes under **`D:\Business\Code\art`**. Any other place needs the owner's yes first, for that place. Agreed so far: `~/craftxr-ai` in WSL (AI models and their libraries), and the CC4 plugin link in Program Files (a link, no files).
+- Scratch files go in `D:\Business\Code\art\characters\_testbench\`, never in a system temp folder. Point `TEMP`/`TMP` at `characters\_testbench\blender-tmp` for Blender.
+- **Always give full `D:/...` output paths.** Blender resolves a relative `render.filepath` from the drive root: that is how `C:\characters` and `C:\_testbench` appeared. Wrap every output path in `os.path.abspath`.
+- After running a new or changed script that writes files, check that nothing new appeared in `C:\`. If it did, tell the owner straight away; the owner decides about deleting.
+
 ## Where things live
 
 Everything stays under `D:\Business\Code\art`:
