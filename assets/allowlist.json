@@ -2870,6 +2870,51 @@
    "exportable": true,
    "verified": true,
    "notes": "Medical Combo; green scrub pants (male)"
+  },
+  {
+   "id": "hair/elder_curly_bob",
+   "type": "hair",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Hair/Group/Lite Hair Plus Elder Vol.1/Curly Bob.rlHair",
+   "license": "reallusion content, bought 2026-11-26 Black Friday (owner); check_export_license after applying",
+   "exportable": true,
+   "verified": false,
+   "notes": "Lite Hair Plus Elder Vol.1; Carter candidate 2026-12-24"
+  },
+  {
+   "id": "hair/elder_edge_curling_bob",
+   "type": "hair",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Hair/Group/Lite Hair Plus Elder Vol.1/Edge Curling Bob.rlHair",
+   "license": "reallusion content, bought 2026-11-26 Black Friday (owner); check_export_license after applying",
+   "exportable": true,
+   "verified": false,
+   "notes": "Lite Hair Plus Elder Vol.1; Carter candidate 2026-12-24"
+  },
+  {
+   "id": "hair/elder_layered_pixie",
+   "type": "hair",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Hair/Group/Lite Hair Plus Elder Vol.1/Layered Pixie.rlHair",
+   "license": "reallusion content, bought 2026-11-26 Black Friday (owner); check_export_license after applying",
+   "exportable": true,
+   "verified": false,
+   "notes": "Lite Hair Plus Elder Vol.1; Carter candidate 2026-12-24"
+  },
+  {
+   "id": "hair/elder_fluffy_pixie",
+   "type": "hair",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Hair/Group/Lite Hair Plus Elder Vol.1/Fluffy Pixie.rlHair",
+   "license": "reallusion content, bought 2026-11-26 Black Friday (owner); check_export_license after applying",
+   "exportable": true,
+   "verified": false,
+   "notes": "Lite Hair Plus Elder Vol.1; Carter candidate 2026-12-24"
+  },
+  {
+   "id": "accessory/glasses_f",
+   "type": "accessory",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Accessory/Head/BBAlley/Female_Labcoat/Glasses.ccAcc",
+   "license": "standard",
+   "exportable": true,
+   "verified": false,
+   "notes": "Medical Combo; plain glasses; Carter candidate 2026-12-24"
   }
  ]
 }
