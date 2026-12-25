@@ -2915,6 +2915,78 @@
    "exportable": true,
    "verified": false,
    "notes": "Medical Combo; plain glasses; Carter candidate 2026-12-24"
+  },
+  {
+   "id": "makeup/eyeliner_extend_bold",
+   "type": "makeup",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Makeup/Eye Makeup/Eyeliner/Makeup & SFX/Extend_Bold.ccSkinGenPreset",
+   "license": "reallusion",
+   "exportable": true,
+   "verified": false,
+   "notes": "Remi (CXRP-1289): bold graphic liner"
+  },
+  {
+   "id": "makeup/eyeshadow_punk",
+   "type": "makeup",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Makeup/Eye Makeup/Eyeshadow/Makeup & SFX/Punk.ccSkinGenPreset",
+   "license": "reallusion",
+   "exportable": true,
+   "verified": false,
+   "notes": "Kiran/Remi (CXRP-1289)"
+  },
+  {
+   "id": "makeup/eyeliner_soft",
+   "type": "makeup",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Makeup/Eye Makeup/Eyeliner/Makeup & SFX/Soft.ccSkinGenPreset",
+   "license": "reallusion",
+   "exportable": true,
+   "verified": false,
+   "notes": "Kiran (CXRP-1289)"
+  },
+  {
+   "id": "makeup/brow_human_anatomy_male_african",
+   "type": "makeup",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Makeup/Eyebrow/Human Anatomy/Male African.ccSkinGenPreset",
+   "license": "reallusion",
+   "exportable": true,
+   "verified": false,
+   "notes": "Remi (CXRP-1289): strong brows"
+  },
+  {
+   "id": "makeup/lip_mulberry",
+   "type": "makeup",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Makeup/Lip Makeup/Makeup & SFX/Mulberry.ccSkinGenPreset",
+   "license": "reallusion",
+   "exportable": true,
+   "verified": false,
+   "notes": "Remi: dark lip (CXRP-1289)"
+  },
+  {
+   "id": "makeup/lip_red_wine",
+   "type": "makeup",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Makeup/Lip Makeup/Makeup & SFX/Red Wine.ccSkinGenPreset",
+   "license": "reallusion",
+   "exportable": true,
+   "verified": false,
+   "notes": "Remi: dark lip (CXRP-1289)"
+  },
+  {
+   "id": "makeup/lip_rosewood",
+   "type": "makeup",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Makeup/Lip Makeup/Makeup & SFX/Rosewood.ccSkinGenPreset",
+   "license": "reallusion",
+   "exportable": true,
+   "verified": false,
+   "notes": "Kiran: tinted lip (CXRP-1289)"
+  },
+  {
+   "id": "clothes/relaxed_shirt_floral",
+   "type": "clothes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Shirts/BBAlley/Kevin_Relaxed_Pant_&_Shirt/Shirt_Untucked_Floral.ccCloth",
+   "license": "reallusion",
+   "exportable": true,
+   "verified": false,
+   "notes": "Kiran (CXRP-1289)"
   }
  ]
 }
