@@ -2341,8 +2341,8 @@
    "license": "reallusion content, bought 2026-11-26 Black Friday (owner); check_export_license after applying",
    "exportable": true,
    "scene_names": [],
-   "verified": false,
-   "notes": "Medical Combo; Harold gown"
+   "verified": true,
+   "notes": "Medical Combo; Harold gown; exportable per CC4 2026-12-25"
   },
   {
    "id": "clothes/gown_male_blue_pattern",
@@ -2706,8 +2706,8 @@
    "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Pants/BBAlley/Medical_Female/Style_1/Scrub_Pants_Navy.ccCloth",
    "license": "standard",
    "exportable": true,
-   "verified": false,
-   "notes": "Medical Combo; navy scrub pants. NPC nurse"
+   "verified": true,
+   "notes": "Medical Combo; navy scrub pants. NPC nurse; exportable per CC4 2026-12-25"
   },
   {
    "id": "shoes/clinic_sneakers_white_f",
@@ -3007,6 +3007,56 @@
    "scene_names": [],
    "verified": true,
    "notes": "Medical Combo; style 2 turquoise scrubs. Dental assistant (Camila), NAIT break room"
+  },
+  {
+   "id": "clothes/gown_female_green",
+   "type": "clothes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Full-body/BBAlley/Patient_Gowns/Female_Gowns/Gown_Green.ccCloth",
+   "license": "reallusion content, bought 2026-11-26 Black Friday (owner); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": true,
+   "notes": "Medical Combo; exportable per CC4 2026-12-25; hospital name printed on the chest: remove it in S4"
+  },
+  {
+   "id": "clothes/gown_female_white_pattern",
+   "type": "clothes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Full-body/BBAlley/Patient_Gowns/Female_Gowns/Gown_White_Pattern.ccCloth",
+   "license": "reallusion content, bought 2026-11-26 Black Friday (owner); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": false,
+   "notes": "Medical Combo"
+  },
+  {
+   "id": "clothes/gown_female_blue_pattern",
+   "type": "clothes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Full-body/BBAlley/Patient_Gowns/Female_Gowns/Gown_Blue_Pattern.ccCloth",
+   "license": "reallusion content, bought 2026-11-26 Black Friday (owner); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": false,
+   "notes": "Medical Combo"
+  },
+  {
+   "id": "clothes/wristband_female",
+   "type": "clothes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Full-body/BBAlley/Patient_Gowns/Female_Gowns/Wristband_F.ccCloth",
+   "license": "reallusion content, bought 2026-11-26 Black Friday (owner); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": false,
+   "notes": "Medical Combo"
+  },
+  {
+   "id": "clothes/gown_male_green",
+   "type": "clothes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Full-body/BBAlley/Patient_Gowns/Male_Gowns/Gown_Green.ccCloth",
+   "license": "reallusion content, bought 2026-11-26 Black Friday (owner); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": false,
+   "notes": "Medical Combo"
   }
  ]
 }
