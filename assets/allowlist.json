@@ -2351,8 +2351,8 @@
    "license": "reallusion content, bought 2026-11-26 Black Friday (owner); check_export_license after applying",
    "exportable": true,
    "scene_names": [],
-   "verified": false,
-   "notes": "Medical Combo"
+   "verified": true,
+   "notes": "Medical Combo; exportable per CC4 2026-12-25"
   },
   {
    "id": "clothes/wristband_male",
@@ -2361,8 +2361,8 @@
    "license": "reallusion content, bought 2026-11-26 Black Friday (owner); check_export_license after applying",
    "exportable": true,
    "scene_names": [],
-   "verified": false,
-   "notes": "Medical Combo"
+   "verified": true,
+   "notes": "Medical Combo; exportable per CC4 2026-12-25"
   },
   {
    "id": "shoes/slipper_l_beige",
@@ -2372,7 +2372,7 @@
    "exportable": true,
    "scene_names": [],
    "verified": false,
-   "notes": "Medical Combo; slippers come as separate L/R | 2026-11-27: L and R are separate .ccShoes and CC4 holds one shoe item, so loading R replaces L. A pair needs a Blender mirror into one garment FBX"
+   "notes": "Medical Combo; slippers come as separate L/R | 2026-11-27: L and R are separate .ccShoes and CC4 holds one shoe item, so loading R replaces L. A pair needs a Blender mirror into one garment FBX | CC4 keeps one shoe item: loading the right slipper removes the left"
   },
   {
    "id": "shoes/slipper_r_beige",
@@ -2733,8 +2733,8 @@
    "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Pants/BBAlley/Medical_Male/Style_1/Scrub_Pants_Navy.ccCloth",
    "license": "standard",
    "exportable": true,
-   "verified": false,
-   "notes": "Medical Combo; navy scrub pants (male)"
+   "verified": true,
+   "notes": "Medical Combo; navy scrub pants (male); exportable per CC4 2026-12-25"
   },
   {
    "id": "shoes/clinic_sneakers_white_m",
@@ -2987,6 +2987,26 @@
    "exportable": true,
    "verified": false,
    "notes": "Kiran (CXRP-1289)"
+  },
+  {
+   "id": "clothes/scrub_shirt_f2_turquoise",
+   "type": "clothes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Shirts/BBAlley/Medical_Female/Style_2/Scrub_Shirt_Turquoise.ccCloth",
+   "license": "reallusion content, bought 2026-11-26 Black Friday (owner); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": true,
+   "notes": "Medical Combo; style 2 turquoise scrubs. Dental assistant (Camila), NAIT break room"
+  },
+  {
+   "id": "clothes/scrub_pants_f2_turquoise",
+   "type": "clothes",
+   "path": "D:/Business/Reallusion/Reallusion Templates/Cloth/Pants/BBAlley/Medical_Female/Style_2/Scrub_Pants_Turquoise.ccCloth",
+   "license": "reallusion content, bought 2026-11-26 Black Friday (owner); check_export_license after applying",
+   "exportable": true,
+   "scene_names": [],
+   "verified": true,
+   "notes": "Medical Combo; style 2 turquoise scrubs. Dental assistant (Camila), NAIT break room"
   }
  ]
 }
