@@ -1,0 +1,32 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "webview",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "D:/Business/Code/art/blender-pipeline/tools/web_server.py",
+        "8765"
+      ],
+      "port": 8765
+    },
+    {
+      "name": "watch",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "D:/Business/Code/art/blender-pipeline/tools/motion_review/watch_server.py",
+        "8767"
+      ],
+      "port": 8767
+    },
+    {
+      "name": "review",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "D:/Business/Code/art/blender-pipeline/tools/review/review_server.py",
+        "8770"
+      ],
+      "port": 8770
+    }
+  ]
+}
