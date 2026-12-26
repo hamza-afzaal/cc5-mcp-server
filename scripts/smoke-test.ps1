@@ -120,7 +120,7 @@ foreach ($p in @("/avatars", "/avatar/info", "/morphs/catalog", "/items", "/came
 $search = Check "search morphs" POST "/morphs/search" -Body @{ query = "Nose Width"; limit = 3 } -Assert { param($r) if (-not $r.Json.result.results) { "no results" } }
 $morphId = $search.Json.result.results[0].id
 [void](Check "get morph" POST "/morph/get" -Body @{ morph_id = $morphId })
-[void](Check "set morphs" POST "/morphs/set" -Body @{ morphs = @(@{ display_name = "Nose Width"; value = -0.2 }) })
+[void](Check "set morphs" POST "/morphs/set" -Body @{ morphs = @(@{ id = $morphId; value = -0.2 }) })
 [void](Check "unknown morph fails loudly" POST "/morphs/set" -Body @{ morphs = @(@{ display_name = "No Such Morph"; value = 0.1 }) } -Expect 400)
 [void](Check "undo" POST "/undo")
 [void](Check "redo" POST "/redo")
